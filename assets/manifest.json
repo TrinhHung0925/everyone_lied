@@ -1,0 +1,1874 @@
+{
+ "images": [
+  "anim/bea_act/01.webp",
+  "anim/bea_act/02.webp",
+  "anim/bea_act/03.webp",
+  "anim/bea_act/04.webp",
+  "anim/bea_act/05.webp",
+  "anim/bea_act/06.webp",
+  "anim/bea_act/07.webp",
+  "anim/bea_act/08.webp",
+  "anim/biscuit_bark/01.webp",
+  "anim/biscuit_bark/02.webp",
+  "anim/biscuit_bark/03.webp",
+  "anim/biscuit_bark/04.webp",
+  "anim/biscuit_bark/05.webp",
+  "anim/biscuit_bark/06.webp",
+  "anim/biscuit_bark/07.webp",
+  "anim/biscuit_bark/08.webp",
+  "anim/biscuit_dance/01.webp",
+  "anim/biscuit_dance/02.webp",
+  "anim/biscuit_dance/03.webp",
+  "anim/biscuit_dance/04.webp",
+  "anim/biscuit_dance/05.webp",
+  "anim/biscuit_dance/06.webp",
+  "anim/biscuit_dance/07.webp",
+  "anim/biscuit_dance/08.webp",
+  "anim/biscuit_run/01.webp",
+  "anim/biscuit_run/02.webp",
+  "anim/biscuit_run/03.webp",
+  "anim/biscuit_run/04.webp",
+  "anim/biscuit_run/05.webp",
+  "anim/biscuit_run/06.webp",
+  "anim/biscuit_run/07.webp",
+  "anim/biscuit_run/08.webp",
+  "anim/biscuit_sleep/01.webp",
+  "anim/biscuit_sleep/02.webp",
+  "anim/biscuit_sleep/03.webp",
+  "anim/biscuit_sleep/04.webp",
+  "anim/biscuit_sleep/05.webp",
+  "anim/biscuit_sleep/06.webp",
+  "anim/biscuit_sleep/07.webp",
+  "anim/biscuit_sleep/08.webp",
+  "anim/biscuit_sniff/01.webp",
+  "anim/biscuit_sniff/02.webp",
+  "anim/biscuit_sniff/03.webp",
+  "anim/biscuit_sniff/04.webp",
+  "anim/biscuit_sniff/05.webp",
+  "anim/biscuit_sniff/06.webp",
+  "anim/biscuit_sniff/07.webp",
+  "anim/biscuit_sniff/08.webp",
+  "anim/biscuit_suspicious/01.webp",
+  "anim/biscuit_suspicious/02.webp",
+  "anim/biscuit_suspicious/03.webp",
+  "anim/biscuit_suspicious/04.webp",
+  "anim/biscuit_suspicious/05.webp",
+  "anim/biscuit_suspicious/06.webp",
+  "anim/biscuit_suspicious/07.webp",
+  "anim/biscuit_suspicious/08.webp",
+  "anim/biscuit_walk/01.webp",
+  "anim/biscuit_walk/02.webp",
+  "anim/biscuit_walk/03.webp",
+  "anim/biscuit_walk/04.webp",
+  "anim/biscuit_walk/05.webp",
+  "anim/biscuit_walk/06.webp",
+  "anim/biscuit_walk/07.webp",
+  "anim/biscuit_walk/08.webp",
+  "anim/boone_act/01.webp",
+  "anim/boone_act/02.webp",
+  "anim/boone_act/03.webp",
+  "anim/boone_act/04.webp",
+  "anim/boone_act/05.webp",
+  "anim/boone_act/06.webp",
+  "anim/boone_act/07.webp",
+  "anim/boone_act/08.webp",
+  "anim/chet_act/01.webp",
+  "anim/chet_act/02.webp",
+  "anim/chet_act/03.webp",
+  "anim/chet_act/04.webp",
+  "anim/chet_act/05.webp",
+  "anim/chet_act/06.webp",
+  "anim/chet_act/07.webp",
+  "anim/chet_act/08.webp",
+  "anim/couple_waltz/01.webp",
+  "anim/couple_waltz/02.webp",
+  "anim/couple_waltz/03.webp",
+  "anim/couple_waltz/04.webp",
+  "anim/couple_waltz/05.webp",
+  "anim/couple_waltz/06.webp",
+  "anim/couple_waltz/07.webp",
+  "anim/couple_waltz/08.webp",
+  "anim/dolly_act/01.webp",
+  "anim/dolly_act/02.webp",
+  "anim/dolly_act/03.webp",
+  "anim/dolly_act/04.webp",
+  "anim/dolly_act/05.webp",
+  "anim/dolly_act/06.webp",
+  "anim/dolly_act/07.webp",
+  "anim/dolly_act/08.webp",
+  "anim/duke_act/01.webp",
+  "anim/duke_act/02.webp",
+  "anim/duke_act/03.webp",
+  "anim/duke_act/04.webp",
+  "anim/duke_act/05.webp",
+  "anim/duke_act/06.webp",
+  "anim/duke_act/07.webp",
+  "anim/duke_act/08.webp",
+  "anim/grubb_act/01.webp",
+  "anim/grubb_act/02.webp",
+  "anim/grubb_act/03.webp",
+  "anim/grubb_act/04.webp",
+  "anim/grubb_act/05.webp",
+  "anim/grubb_act/06.webp",
+  "anim/grubb_act/07.webp",
+  "anim/grubb_act/08.webp",
+  "anim/marsh_act/01.webp",
+  "anim/marsh_act/02.webp",
+  "anim/marsh_act/03.webp",
+  "anim/marsh_act/04.webp",
+  "anim/marsh_act/05.webp",
+  "anim/marsh_act/06.webp",
+  "anim/marsh_act/07.webp",
+  "anim/marsh_act/08.webp",
+  "anim/nell_cheer/01.webp",
+  "anim/nell_cheer/02.webp",
+  "anim/nell_cheer/03.webp",
+  "anim/nell_cheer/04.webp",
+  "anim/nell_cheer/05.webp",
+  "anim/nell_cheer/06.webp",
+  "anim/nell_cheer/07.webp",
+  "anim/nell_cheer/08.webp",
+  "anim/nell_search/01.webp",
+  "anim/nell_search/02.webp",
+  "anim/nell_search/03.webp",
+  "anim/nell_search/04.webp",
+  "anim/nell_search/05.webp",
+  "anim/nell_search/06.webp",
+  "anim/nell_search/07.webp",
+  "anim/nell_search/08.webp",
+  "anim/nell_shock/01.webp",
+  "anim/nell_shock/02.webp",
+  "anim/nell_shock/03.webp",
+  "anim/nell_shock/04.webp",
+  "anim/nell_shock/05.webp",
+  "anim/nell_shock/06.webp",
+  "anim/nell_shock/07.webp",
+  "anim/nell_shock/08.webp",
+  "anim/nell_sneak/01.webp",
+  "anim/nell_sneak/02.webp",
+  "anim/nell_sneak/03.webp",
+  "anim/nell_sneak/04.webp",
+  "anim/nell_sneak/05.webp",
+  "anim/nell_sneak/06.webp",
+  "anim/nell_sneak/07.webp",
+  "anim/nell_sneak/08.webp",
+  "anim/nell_walk/01.webp",
+  "anim/nell_walk/02.webp",
+  "anim/nell_walk/03.webp",
+  "anim/nell_walk/04.webp",
+  "anim/nell_walk/05.webp",
+  "anim/nell_walk/06.webp",
+  "anim/nell_walk/07.webp",
+  "anim/nell_walk/08.webp",
+  "anim/pemberton_act/01.webp",
+  "anim/pemberton_act/02.webp",
+  "anim/pemberton_act/03.webp",
+  "anim/pemberton_act/04.webp",
+  "anim/pemberton_act/05.webp",
+  "anim/pemberton_act/06.webp",
+  "anim/pemberton_act/07.webp",
+  "anim/pemberton_act/08.webp",
+  "anim/pickle_dance/01.webp",
+  "anim/pickle_dance/02.webp",
+  "anim/pickle_dance/03.webp",
+  "anim/pickle_dance/04.webp",
+  "anim/pickle_dance/05.webp",
+  "anim/pickle_dance/06.webp",
+  "anim/pickle_dance/07.webp",
+  "anim/pickle_dance/08.webp",
+  "anim/pony_sneak/01.webp",
+  "anim/pony_sneak/02.webp",
+  "anim/pony_sneak/03.webp",
+  "anim/pony_sneak/04.webp",
+  "anim/pony_sneak/05.webp",
+  "anim/pony_sneak/06.webp",
+  "anim/pony_sneak/07.webp",
+  "anim/pony_sneak/08.webp",
+  "anim/preston_act/01.webp",
+  "anim/preston_act/02.webp",
+  "anim/preston_act/03.webp",
+  "anim/preston_act/04.webp",
+  "anim/preston_act/05.webp",
+  "anim/preston_act/06.webp",
+  "anim/preston_act/07.webp",
+  "anim/preston_act/08.webp",
+  "anim/rat_run/01.webp",
+  "anim/rat_run/02.webp",
+  "anim/rat_run/03.webp",
+  "anim/rat_run/04.webp",
+  "anim/rat_run/05.webp",
+  "anim/rat_run/06.webp",
+  "anim/rat_run/07.webp",
+  "anim/rat_run/08.webp",
+  "anim/rose_act/01.webp",
+  "anim/rose_act/02.webp",
+  "anim/rose_act/03.webp",
+  "anim/rose_act/04.webp",
+  "anim/rose_act/05.webp",
+  "anim/rose_act/06.webp",
+  "anim/rose_act/07.webp",
+  "anim/rose_act/08.webp",
+  "anim/vivian_act/01.webp",
+  "anim/vivian_act/02.webp",
+  "anim/vivian_act/03.webp",
+  "anim/vivian_act/04.webp",
+  "anim/vivian_act/05.webp",
+  "anim/vivian_act/06.webp",
+  "anim/vivian_act/07.webp",
+  "anim/vivian_act/08.webp",
+  "characters/bea/angry.webp",
+  "characters/bea/caught.webp",
+  "characters/bea/fake_smile.webp",
+  "characters/bea/neutral.webp",
+  "characters/bea/sad.webp",
+  "characters/bea/shocked.webp",
+  "characters/bea/smug.webp",
+  "characters/bea/talk.webp",
+  "characters/boone/angry.webp",
+  "characters/boone/caught.webp",
+  "characters/boone/fake_smile.webp",
+  "characters/boone/neutral.webp",
+  "characters/boone/sad.webp",
+  "characters/boone/shocked.webp",
+  "characters/boone/smug.webp",
+  "characters/boone/talk.webp",
+  "characters/chet/angry.webp",
+  "characters/chet/caught.webp",
+  "characters/chet/fake_smile.webp",
+  "characters/chet/neutral.webp",
+  "characters/chet/sad.webp",
+  "characters/chet/shocked.webp",
+  "characters/chet/smug.webp",
+  "characters/chet/talk.webp",
+  "characters/dolly/angry.webp",
+  "characters/dolly/caught.webp",
+  "characters/dolly/fake_smile.webp",
+  "characters/dolly/neutral.webp",
+  "characters/dolly/sad.webp",
+  "characters/dolly/shocked.webp",
+  "characters/dolly/smug.webp",
+  "characters/dolly/talk.webp",
+  "characters/duke/angry.webp",
+  "characters/duke/caught.webp",
+  "characters/duke/fake_smile.webp",
+  "characters/duke/neutral.webp",
+  "characters/duke/sad.webp",
+  "characters/duke/shocked.webp",
+  "characters/duke/smug.webp",
+  "characters/duke/talk.webp",
+  "characters/grubb/angry.webp",
+  "characters/grubb/caught.webp",
+  "characters/grubb/fake_smile.webp",
+  "characters/grubb/neutral.webp",
+  "characters/grubb/sad.webp",
+  "characters/grubb/shocked.webp",
+  "characters/grubb/smug.webp",
+  "characters/grubb/talk.webp",
+  "characters/marsh/angry.webp",
+  "characters/marsh/caught.webp",
+  "characters/marsh/fake_smile.webp",
+  "characters/marsh/neutral.webp",
+  "characters/marsh/sad.webp",
+  "characters/marsh/shocked.webp",
+  "characters/marsh/smug.webp",
+  "characters/marsh/talk.webp",
+  "characters/nell/angry.webp",
+  "characters/nell/caught.webp",
+  "characters/nell/fake_smile.webp",
+  "characters/nell/neutral.webp",
+  "characters/nell/sad.webp",
+  "characters/nell/shocked.webp",
+  "characters/nell/smug.webp",
+  "characters/nell/talk.webp",
+  "characters/pemberton/angry.webp",
+  "characters/pemberton/caught.webp",
+  "characters/pemberton/fake_smile.webp",
+  "characters/pemberton/neutral.webp",
+  "characters/pemberton/sad.webp",
+  "characters/pemberton/shocked.webp",
+  "characters/pemberton/smug.webp",
+  "characters/pemberton/talk.webp",
+  "characters/pony/angry.webp",
+  "characters/pony/neutral.webp",
+  "characters/pony/smug.webp",
+  "characters/pony/talk.webp",
+  "characters/preston/angry.webp",
+  "characters/preston/caught.webp",
+  "characters/preston/fake_smile.webp",
+  "characters/preston/neutral.webp",
+  "characters/preston/sad.webp",
+  "characters/preston/shocked.webp",
+  "characters/preston/smug.webp",
+  "characters/preston/talk.webp",
+  "characters/rose/angry.webp",
+  "characters/rose/caught.webp",
+  "characters/rose/fake_smile.webp",
+  "characters/rose/neutral.webp",
+  "characters/rose/sad.webp",
+  "characters/rose/shocked.webp",
+  "characters/rose/smug.webp",
+  "characters/rose/talk.webp",
+  "characters/vivian/angry.webp",
+  "characters/vivian/caught.webp",
+  "characters/vivian/fake_smile.webp",
+  "characters/vivian/neutral.webp",
+  "characters/vivian/sad.webp",
+  "characters/vivian/shocked.webp",
+  "characters/vivian/smug.webp",
+  "characters/vivian/talk.webp",
+  "clues/baby_photo.webp",
+  "clues/bakery_receipt.webp",
+  "clues/biscuit_bow.webp",
+  "clues/black_veil.webp",
+  "clues/broken_headlight.webp",
+  "clues/burnt_fuse.webp",
+  "clues/bus_ticket.webp",
+  "clues/butler_glove.webp",
+  "clues/cash_envelope.webp",
+  "clues/cracked_phone.webp",
+  "clues/cut_rope.webp",
+  "clues/dumbwaiter_rope.webp",
+  "clues/fake_pearls.webp",
+  "clues/food_tray.webp",
+  "clues/foxglove.webp",
+  "clues/ghost_sheet.webp",
+  "clues/headshot.webp",
+  "clues/iou_note.webp",
+  "clues/lemon_drops.webp",
+  "clues/medicine_bottle.webp",
+  "clues/mustard_bow_tie.webp",
+  "clues/opera_glove.webp",
+  "clues/pearl_earring.webp",
+  "clues/poison_vial.webp",
+  "clues/police_notebook.webp",
+  "clues/pony_mask.webp",
+  "clues/ransom_note.webp",
+  "clues/rose_teacup.webp",
+  "clues/second_will.webp",
+  "clues/shoe_buckle.webp",
+  "clues/stage_blood.webp",
+  "clues/tea_tin.webp",
+  "clues/torn_cheque.webp",
+  "clues/trust_ledger.webp",
+  "clues/tunnel_map.webp",
+  "clues/vet_diploma.webp",
+  "clues/video_tape.webp",
+  "clues/wedding_photo.webp",
+  "clues/wig_stand.webp",
+  "fx/cake_splat/01.webp",
+  "fx/cake_splat/02.webp",
+  "fx/cake_splat/03.webp",
+  "fx/cake_splat/04.webp",
+  "fx/cake_splat/05.webp",
+  "fx/cake_splat/06.webp",
+  "fx/cake_splat/07.webp",
+  "fx/cake_splat/08.webp",
+  "fx/candle_flame/01.webp",
+  "fx/candle_flame/02.webp",
+  "fx/candle_flame/03.webp",
+  "fx/candle_flame/04.webp",
+  "fx/candle_flame/05.webp",
+  "fx/candle_flame/06.webp",
+  "fx/candle_flame/07.webp",
+  "fx/candle_flame/08.webp",
+  "fx/chest_open/01.webp",
+  "fx/chest_open/02.webp",
+  "fx/chest_open/03.webp",
+  "fx/chest_open/04.webp",
+  "fx/chest_open/05.webp",
+  "fx/chest_open/06.webp",
+  "fx/chest_open/07.webp",
+  "fx/chest_open/08.webp",
+  "fx/clue_found/01.webp",
+  "fx/clue_found/02.webp",
+  "fx/clue_found/03.webp",
+  "fx/clue_found/04.webp",
+  "fx/clue_found/05.webp",
+  "fx/clue_found/06.webp",
+  "fx/clue_found/07.webp",
+  "fx/clue_found/08.webp",
+  "fx/coin_spin/01.webp",
+  "fx/coin_spin/02.webp",
+  "fx/coin_spin/03.webp",
+  "fx/coin_spin/04.webp",
+  "fx/coin_spin/05.webp",
+  "fx/coin_spin/06.webp",
+  "fx/coin_spin/07.webp",
+  "fx/coin_spin/08.webp",
+  "fx/confetti/01.webp",
+  "fx/confetti/02.webp",
+  "fx/confetti/03.webp",
+  "fx/confetti/04.webp",
+  "fx/confetti/05.webp",
+  "fx/confetti/06.webp",
+  "fx/confetti/07.webp",
+  "fx/confetti/08.webp",
+  "fx/crow/01.webp",
+  "fx/crow/02.webp",
+  "fx/crow/03.webp",
+  "fx/crow/04.webp",
+  "fx/crow/05.webp",
+  "fx/crow/06.webp",
+  "fx/crow/07.webp",
+  "fx/crow/08.webp",
+  "fx/door_open/01.webp",
+  "fx/door_open/02.webp",
+  "fx/door_open/03.webp",
+  "fx/door_open/04.webp",
+  "fx/door_open/05.webp",
+  "fx/door_open/06.webp",
+  "fx/door_open/07.webp",
+  "fx/door_open/08.webp",
+  "fx/fireplace/01.webp",
+  "fx/fireplace/02.webp",
+  "fx/fireplace/03.webp",
+  "fx/fireplace/04.webp",
+  "fx/fireplace/05.webp",
+  "fx/fireplace/06.webp",
+  "fx/fireplace/07.webp",
+  "fx/fireplace/08.webp",
+  "fx/ghost/01.webp",
+  "fx/ghost/02.webp",
+  "fx/ghost/03.webp",
+  "fx/ghost/04.webp",
+  "fx/ghost/05.webp",
+  "fx/ghost/06.webp",
+  "fx/ghost/07.webp",
+  "fx/ghost/08.webp",
+  "fx/letter_open/01.webp",
+  "fx/letter_open/02.webp",
+  "fx/letter_open/03.webp",
+  "fx/letter_open/04.webp",
+  "fx/letter_open/05.webp",
+  "fx/letter_open/06.webp",
+  "fx/letter_open/07.webp",
+  "fx/letter_open/08.webp",
+  "fx/lie_mask/01.webp",
+  "fx/lie_mask/02.webp",
+  "fx/lie_mask/03.webp",
+  "fx/lie_mask/04.webp",
+  "fx/lie_mask/05.webp",
+  "fx/lie_mask/06.webp",
+  "fx/lie_mask/07.webp",
+  "fx/lie_mask/08.webp",
+  "fx/lightning/01.webp",
+  "fx/lightning/02.webp",
+  "fx/lightning/03.webp",
+  "fx/lightning/04.webp",
+  "fx/lightning/05.webp",
+  "fx/lightning/06.webp",
+  "fx/lightning/07.webp",
+  "fx/lightning/08.webp",
+  "fx/moth/01.webp",
+  "fx/moth/02.webp",
+  "fx/moth/03.webp",
+  "fx/moth/04.webp",
+  "fx/moth/05.webp",
+  "fx/moth/06.webp",
+  "fx/moth/07.webp",
+  "fx/moth/08.webp",
+  "fx/smoke_poof/01.webp",
+  "fx/smoke_poof/02.webp",
+  "fx/smoke_poof/03.webp",
+  "fx/smoke_poof/04.webp",
+  "fx/smoke_poof/05.webp",
+  "fx/smoke_poof/06.webp",
+  "fx/smoke_poof/07.webp",
+  "fx/smoke_poof/08.webp",
+  "fx/sparkle/01.webp",
+  "fx/sparkle/02.webp",
+  "fx/sparkle/03.webp",
+  "fx/sparkle/04.webp",
+  "fx/sparkle/05.webp",
+  "fx/sparkle/06.webp",
+  "fx/sparkle/07.webp",
+  "fx/sparkle/08.webp",
+  "fx/steam/01.webp",
+  "fx/steam/02.webp",
+  "fx/steam/03.webp",
+  "fx/steam/04.webp",
+  "fx/steam/05.webp",
+  "fx/steam/06.webp",
+  "fx/steam/07.webp",
+  "fx/steam/08.webp",
+  "items/01_library/black_knight.webp",
+  "items/01_library/brass_bell.webp",
+  "items/01_library/brass_key.webp",
+  "items/01_library/candle.webp",
+  "items/01_library/feather_quill.webp",
+  "items/01_library/magnifying_glass.webp",
+  "items/01_library/pearl_earring.webp",
+  "items/01_library/pocket_watch.webp",
+  "items/01_library/reading_glasses.webp",
+  "items/01_library/red_glove.webp",
+  "items/01_library/torn_photo.webp",
+  "items/01_library/wax_seal_letter.webp",
+  "items/02_dining_room/birthday_candle.webp",
+  "items/02_dining_room/blue_balloon.webp",
+  "items/02_dining_room/burnt_fuse.webp",
+  "items/02_dining_room/cake_knife.webp",
+  "items/02_dining_room/champagne_glass.webp",
+  "items/02_dining_room/gift_box.webp",
+  "items/02_dining_room/party_hat.webp",
+  "items/02_dining_room/place_card.webp",
+  "items/02_dining_room/salt_shaker.webp",
+  "items/02_dining_room/silver_fork.webp",
+  "items/02_dining_room/stained_napkin.webp",
+  "items/02_dining_room/teacup_rose.webp",
+  "items/03_rose_bedroom/alarm_clock.webp",
+  "items/03_rose_bedroom/diary.webp",
+  "items/03_rose_bedroom/fake_pearls.webp",
+  "items/03_rose_bedroom/hair_brush.webp",
+  "items/03_rose_bedroom/hand_fan.webp",
+  "items/03_rose_bedroom/hot_water_bottle.webp",
+  "items/03_rose_bedroom/lipstick.webp",
+  "items/03_rose_bedroom/medicine_bottle.webp",
+  "items/03_rose_bedroom/music_box.webp",
+  "items/03_rose_bedroom/perfume_bottle.webp",
+  "items/03_rose_bedroom/red_glasses.webp",
+  "items/03_rose_bedroom/slippers.webp",
+  "items/04_kitchen/bakery_receipt.webp",
+  "items/04_kitchen/cheese_wedge.webp",
+  "items/04_kitchen/egg_timer.webp",
+  "items/04_kitchen/mouse_trap.webp",
+  "items/04_kitchen/oven_mitt.webp",
+  "items/04_kitchen/pepper_mill.webp",
+  "items/04_kitchen/pickle_jar.webp",
+  "items/04_kitchen/recipe_card.webp",
+  "items/04_kitchen/rolling_pin.webp",
+  "items/04_kitchen/tea_tin.webp",
+  "items/04_kitchen/whisk.webp",
+  "items/04_kitchen/wooden_spoon.webp",
+  "items/05_game_room/ace_card.webp",
+  "items/05_game_room/billiard_ball.webp",
+  "items/05_game_room/bow_tie.webp",
+  "items/05_game_room/cigar.webp",
+  "items/05_game_room/corkscrew.webp",
+  "items/05_game_room/dart.webp",
+  "items/05_game_room/dice.webp",
+  "items/05_game_room/golf_ball.webp",
+  "items/05_game_room/iou_note.webp",
+  "items/05_game_room/poker_chips.webp",
+  "items/05_game_room/trophy_cup.webp",
+  "items/05_game_room/whiskey_glass.webp",
+  "items/06_garage/broken_headlight.webp",
+  "items/06_garage/car_key.webp",
+  "items/06_garage/flashlight.webp",
+  "items/06_garage/jumper_cables.webp",
+  "items/06_garage/muddy_boot.webp",
+  "items/06_garage/oil_can.webp",
+  "items/06_garage/paint_can.webp",
+  "items/06_garage/rubber_duck.webp",
+  "items/06_garage/screwdriver.webp",
+  "items/06_garage/spark_plug.webp",
+  "items/06_garage/tow_receipt.webp",
+  "items/06_garage/wrench.webp",
+  "items/07_greenhouse/butterfly_pin.webp",
+  "items/07_greenhouse/flower_pot.webp",
+  "items/07_greenhouse/foxglove.webp",
+  "items/07_greenhouse/garden_trowel.webp",
+  "items/07_greenhouse/ghost_projector.webp",
+  "items/07_greenhouse/plant_label.webp",
+  "items/07_greenhouse/pruning_shears.webp",
+  "items/07_greenhouse/seed_packet.webp",
+  "items/07_greenhouse/snail.webp",
+  "items/07_greenhouse/spray_bottle.webp",
+  "items/07_greenhouse/tunnel_map.webp",
+  "items/07_greenhouse/watering_can.webp",
+  "items/08_garden/bird_nest.webp",
+  "items/08_garden/broken_phone.webp",
+  "items/08_garden/dog_bone.webp",
+  "items/08_garden/donut.webp",
+  "items/08_garden/ear_trumpet.webp",
+  "items/08_garden/garden_gnome.webp",
+  "items/08_garden/lantern.webp",
+  "items/08_garden/police_badge.webp",
+  "items/08_garden/rusty_padlock.webp",
+  "items/08_garden/shovel.webp",
+  "items/08_garden/velvet_pouch.webp",
+  "items/08_garden/white_sheet.webp",
+  "items/09_study/cheque.webp",
+  "items/09_study/fountain_pen.webp",
+  "items/09_study/ink_bottle.webp",
+  "items/09_study/ledger.webp",
+  "items/09_study/letter_opener.webp",
+  "items/09_study/paper_clip_chain.webp",
+  "items/09_study/rubber_stamp.webp",
+  "items/09_study/safe_dial.webp",
+  "items/09_study/second_will.webp",
+  "items/09_study/tape_recorder.webp",
+  "items/09_study/typewriter_ribbon.webp",
+  "items/09_study/vet_diploma.webp",
+  "items/10_wine_cellar/candle_stub.webp",
+  "items/10_wine_cellar/coin_sack.webp",
+  "items/10_wine_cellar/crowbar.webp",
+  "items/10_wine_cellar/dusty_bottle.webp",
+  "items/10_wine_cellar/food_tray.webp",
+  "items/10_wine_cellar/grape_bunch.webp",
+  "items/10_wine_cellar/iron_key.webp",
+  "items/10_wine_cellar/rat.webp",
+  "items/10_wine_cellar/rope.webp",
+  "items/10_wine_cellar/spider.webp",
+  "items/10_wine_cellar/white_butler_glove.webp",
+  "items/10_wine_cellar/wine_cork.webp",
+  "items/11_attic/baby_photo.webp",
+  "items/11_attic/fake_blood.webp",
+  "items/11_attic/gramophone.webp",
+  "items/11_attic/knitting_ball.webp",
+  "items/11_attic/love_letters.webp",
+  "items/11_attic/moth.webp",
+  "items/11_attic/old_camera.webp",
+  "items/11_attic/opera_glasses.webp",
+  "items/11_attic/teddy_bear.webp",
+  "items/11_attic/theater_mask.webp",
+  "items/11_attic/tin_soldier.webp",
+  "items/11_attic/wig.webp",
+  "items/12_secret_room/binoculars.webp",
+  "items/12_secret_room/crossword.webp",
+  "items/12_secret_room/headphones.webp",
+  "items/12_secret_room/pickle_brooch.webp",
+  "items/12_secret_room/pickle_sandwich.webp",
+  "items/12_secret_room/poison_vial.webp",
+  "items/12_secret_room/push_pins.webp",
+  "items/12_secret_room/red_string.webp",
+  "items/12_secret_room/remote_control.webp",
+  "items/12_secret_room/tea_thermos.webp",
+  "items/12_secret_room/video_tape.webp",
+  "items/12_secret_room/walkie_talkie.webp",
+  "items/13_chapel/black_hat.webp",
+  "items/13_chapel/cash_envelope.webp",
+  "items/13_chapel/church_bell.webp",
+  "items/13_chapel/collection_plate.webp",
+  "items/13_chapel/funeral_fan.webp",
+  "items/13_chapel/handkerchief.webp",
+  "items/13_chapel/headshot.webp",
+  "items/13_chapel/hymn_book.webp",
+  "items/13_chapel/mint_tin.webp",
+  "items/13_chapel/organ_pipe.webp",
+  "items/13_chapel/rosary_beads.webp",
+  "items/13_chapel/white_lily.webp",
+  "items/14_crypt/bat.webp",
+  "items/14_crypt/black_veil.webp",
+  "items/14_crypt/bone_key.webp",
+  "items/14_crypt/candle_lantern.webp",
+  "items/14_crypt/lizard.webp",
+  "items/14_crypt/old_crown.webp",
+  "items/14_crypt/pickaxe.webp",
+  "items/14_crypt/ring_box.webp",
+  "items/14_crypt/skull.webp",
+  "items/14_crypt/stone_angel.webp",
+  "items/14_crypt/torch.webp",
+  "items/14_crypt/urn.webp",
+  "items/15_ballroom/cocktail.webp",
+  "items/15_ballroom/crystal_drop.webp",
+  "items/15_ballroom/cufflink.webp",
+  "items/15_ballroom/cut_rope.webp",
+  "items/15_ballroom/dance_shoe.webp",
+  "items/15_ballroom/feather_mask.webp",
+  "items/15_ballroom/metronome.webp",
+  "items/15_ballroom/opera_glove.webp",
+  "items/15_ballroom/pony_mask.webp",
+  "items/15_ballroom/raffle_drum.webp",
+  "items/15_ballroom/trumpet.webp",
+  "items/15_ballroom/violin.webp",
+  "items/16_clock_tower/brass_gear.webp",
+  "items/16_clock_tower/clock_hand.webp",
+  "items/16_clock_tower/cuckoo_bird.webp",
+  "items/16_clock_tower/grease_can.webp",
+  "items/16_clock_tower/hourglass.webp",
+  "items/16_clock_tower/leather_goggles.webp",
+  "items/16_clock_tower/lemon_drops.webp",
+  "items/16_clock_tower/owl_feather.webp",
+  "items/16_clock_tower/paper_plane.webp",
+  "items/16_clock_tower/pigeon_egg.webp",
+  "items/16_clock_tower/tool_roll.webp",
+  "items/16_clock_tower/wind_up_key.webp",
+  "items/17_pickle_factory/biscuit_bow.webp",
+  "items/17_pickle_factory/dill_bunch.webp",
+  "items/17_pickle_factory/garlic.webp",
+  "items/17_pickle_factory/giant_pickle.webp",
+  "items/17_pickle_factory/hard_hat.webp",
+  "items/17_pickle_factory/jar_lid.webp",
+  "items/17_pickle_factory/lunch_box.webp",
+  "items/17_pickle_factory/pressure_gauge.webp",
+  "items/17_pickle_factory/rubber_gloves.webp",
+  "items/17_pickle_factory/shoe_buckle.webp",
+  "items/17_pickle_factory/valve_wheel.webp",
+  "items/17_pickle_factory/whistle.webp",
+  "items/18_servants_passage/broom.webp",
+  "items/18_servants_passage/clothes_pin.webp",
+  "items/18_servants_passage/dumbwaiter_rope.webp",
+  "items/18_servants_passage/feather_duster.webp",
+  "items/18_servants_passage/iron.webp",
+  "items/18_servants_passage/laundry_soap.webp",
+  "items/18_servants_passage/light_bulb.webp",
+  "items/18_servants_passage/mouse_house.webp",
+  "items/18_servants_passage/servant_bell.webp",
+  "items/18_servants_passage/sewing_kit.webp",
+  "items/18_servants_passage/sock.webp",
+  "items/18_servants_passage/wedding_photo.webp",
+  "rooms/01_library.webp",
+  "rooms/02_dining_room.webp",
+  "rooms/03_rose_bedroom.webp",
+  "rooms/04_kitchen.webp",
+  "rooms/05_game_room.webp",
+  "rooms/06_garage.webp",
+  "rooms/07_greenhouse.webp",
+  "rooms/08_garden.webp",
+  "rooms/09_study.webp",
+  "rooms/10_wine_cellar.webp",
+  "rooms/11_attic.webp",
+  "rooms/12_secret_room.webp",
+  "rooms/13_chapel.webp",
+  "rooms/14_crypt.webp",
+  "rooms/15_ballroom.webp",
+  "rooms/16_clock_tower.webp",
+  "rooms/17_pickle_factory.webp",
+  "rooms/18_servants_passage.webp",
+  "scenes/ball.webp",
+  "scenes/ch1_1_arrival.webp",
+  "scenes/ch1_2_toast.webp",
+  "scenes/ch1_3_cake.webp",
+  "scenes/ch1_4_library_confront.webp",
+  "scenes/ch2_1_will_reading.webp",
+  "scenes/ch2_2_tea.webp",
+  "scenes/ch2_3_doctor.webp",
+  "scenes/ch2_4_store_cake.webp",
+  "scenes/ch3_1_poker.webp",
+  "scenes/ch3_2_crash.webp",
+  "scenes/ch3_3_sheriff.webp",
+  "scenes/ch3_4_fusebox.webp",
+  "scenes/ch4_1_ghost.webp",
+  "scenes/ch4_2_preston.webp",
+  "scenes/ch4_3_digging.webp",
+  "scenes/ch4_4_tunnel.webp",
+  "scenes/ch5_1_safe.webp",
+  "scenes/ch5_2_butler.webp",
+  "scenes/ch5_3_chase.webp",
+  "scenes/ch5_4_bricks.webp",
+  "scenes/ch6_1_hideout.webp",
+  "scenes/ch6_2_bea.webp",
+  "scenes/ch6_3_gathering.webp",
+  "scenes/ch6_4_return.webp",
+  "scenes/chandelier.webp",
+  "scenes/clock_fall.webp",
+  "scenes/clock_hand.webp",
+  "scenes/coffin.webp",
+  "scenes/crash.webp",
+  "scenes/dognap.webp",
+  "scenes/end_butler.webp",
+  "scenes/end_duke.webp",
+  "scenes/end_grubb_wins.webp",
+  "scenes/end_nell_lied.webp",
+  "scenes/end_true.webp",
+  "scenes/end_wrong_vivian.webp",
+  "scenes/funeral.webp",
+  "scenes/guest_photo.webp",
+  "scenes/ham.webp",
+  "scenes/husband.webp",
+  "scenes/pantry.webp",
+  "scenes/pony_balcony.webp",
+  "scenes/ransom.webp",
+  "scenes/reno.webp",
+  "scenes/reunion.webp",
+  "scenes/title.webp",
+  "scenes/vat.webp",
+  "ui/accuse.webp",
+  "ui/app_icon.webp",
+  "ui/arrow_left.webp",
+  "ui/arrow_right.webp",
+  "ui/banner.webp",
+  "ui/btn_blue.webp",
+  "ui/btn_gold.webp",
+  "ui/btn_green.webp",
+  "ui/btn_grey.webp",
+  "ui/btn_red.webp",
+  "ui/case_file.webp",
+  "ui/chapter_card.webp",
+  "ui/chat.webp",
+  "ui/check.webp",
+  "ui/clock.webp",
+  "ui/close.webp",
+  "ui/coin.webp",
+  "ui/dialog_box.webp",
+  "ui/frame_portrait.webp",
+  "ui/gem.webp",
+  "ui/gift.webp",
+  "ui/heart.webp",
+  "ui/heart_broken.webp",
+  "ui/hint_paw.webp",
+  "ui/home.webp",
+  "ui/item_slot.webp",
+  "ui/item_slot_found.webp",
+  "ui/lie.webp",
+  "ui/lock.webp",
+  "ui/magnifier.webp",
+  "ui/map.webp",
+  "ui/map_grounds.webp",
+  "ui/map_mansion.webp",
+  "ui/name_tag.webp",
+  "ui/notebook.webp",
+  "ui/paper_note.webp",
+  "ui/pause.webp",
+  "ui/play.webp",
+  "ui/polaroid.webp",
+  "ui/popup.webp",
+  "ui/progress_bar.webp",
+  "ui/settings.webp",
+  "ui/shop.webp",
+  "ui/sound_off.webp",
+  "ui/sound_on.webp",
+  "ui/stamp_round.webp",
+  "ui/star_empty.webp",
+  "ui/star_full.webp",
+  "ui/trophy.webp",
+  "ui/truth.webp",
+  "ui/unlock.webp",
+  "ui/video_ad.webp",
+  "ui/warning.webp"
+ ],
+ "animations": {
+  "fx/candle_flame": {
+   "fps": 10,
+   "frames": 8
+  },
+  "anim/biscuit_walk": {
+   "fps": 10,
+   "frames": 8
+  },
+  "anim/biscuit_sniff": {
+   "fps": 8,
+   "frames": 8
+  },
+  "anim/biscuit_bark": {
+   "fps": 10,
+   "frames": 8
+  },
+  "anim/biscuit_sleep": {
+   "fps": 5,
+   "frames": 8
+  },
+  "anim/biscuit_dance": {
+   "fps": 10,
+   "frames": 8
+  },
+  "anim/nell_walk": {
+   "fps": 10,
+   "frames": 8
+  },
+  "anim/nell_search": {
+   "fps": 7,
+   "frames": 8
+  },
+  "anim/nell_cheer": {
+   "fps": 10,
+   "frames": 8
+  },
+  "anim/vivian_act": {
+   "fps": 7,
+   "frames": 8
+  },
+  "anim/chet_act": {
+   "fps": 7,
+   "frames": 8
+  },
+  "anim/pemberton_act": {
+   "fps": 7,
+   "frames": 8
+  },
+  "anim/dolly_act": {
+   "fps": 7,
+   "frames": 8
+  },
+  "anim/preston_act": {
+   "fps": 7,
+   "frames": 8
+  },
+  "anim/grubb_act": {
+   "fps": 7,
+   "frames": 8
+  },
+  "anim/bea_act": {
+   "fps": 7,
+   "frames": 8
+  },
+  "anim/boone_act": {
+   "fps": 7,
+   "frames": 8
+  },
+  "anim/rose_act": {
+   "fps": 7,
+   "frames": 8
+  },
+  "fx/fireplace": {
+   "fps": 10,
+   "frames": 8
+  },
+  "fx/sparkle": {
+   "fps": 14,
+   "frames": 8
+  },
+  "fx/clue_found": {
+   "fps": 14,
+   "frames": 8
+  },
+  "fx/lightning": {
+   "fps": 14,
+   "frames": 8
+  },
+  "fx/smoke_poof": {
+   "fps": 12,
+   "frames": 8
+  },
+  "fx/steam": {
+   "fps": 8,
+   "frames": 8
+  },
+  "fx/moth": {
+   "fps": 12,
+   "frames": 8
+  },
+  "fx/crow": {
+   "fps": 10,
+   "frames": 8
+  },
+  "fx/coin_spin": {
+   "fps": 12,
+   "frames": 8
+  },
+  "fx/door_open": {
+   "fps": 9,
+   "frames": 8
+  },
+  "fx/letter_open": {
+   "fps": 8,
+   "frames": 8
+  },
+  "fx/chest_open": {
+   "fps": 9,
+   "frames": 8
+  },
+  "fx/ghost": {
+   "fps": 8,
+   "frames": 8
+  },
+  "anim/biscuit_run": {
+   "fps": 14,
+   "frames": 8
+  },
+  "anim/biscuit_suspicious": {
+   "fps": 6,
+   "frames": 8
+  },
+  "anim/nell_sneak": {
+   "fps": 8,
+   "frames": 8
+  },
+  "anim/nell_shock": {
+   "fps": 10,
+   "frames": 8
+  },
+  "anim/pickle_dance": {
+   "fps": 10,
+   "frames": 8
+  },
+  "anim/rat_run": {
+   "fps": 14,
+   "frames": 8
+  },
+  "fx/cake_splat": {
+   "fps": 12,
+   "frames": 8
+  },
+  "fx/confetti": {
+   "fps": 12,
+   "frames": 8
+  },
+  "fx/lie_mask": {
+   "fps": 9,
+   "frames": 8
+  },
+  "anim/marsh_act": {
+   "fps": 7,
+   "frames": 8
+  },
+  "anim/pony_sneak": {
+   "fps": 8,
+   "frames": 8
+  },
+  "anim/duke_act": {
+   "fps": 7,
+   "frames": 8
+  },
+  "anim/couple_waltz": {
+   "fps": 7,
+   "frames": 8
+  }
+ },
+ "sizes": {
+  "items/01_library/black_knight": [
+   178,
+   298
+  ],
+  "items/01_library/brass_bell": [
+   284,
+   245
+  ],
+  "items/01_library/brass_key": [
+   273,
+   288
+  ],
+  "items/01_library/candle": [
+   263,
+   296
+  ],
+  "items/01_library/feather_quill": [
+   286,
+   294
+  ],
+  "items/01_library/magnifying_glass": [
+   276,
+   267
+  ],
+  "items/01_library/pearl_earring": [
+   110,
+   269
+  ],
+  "items/01_library/pocket_watch": [
+   277,
+   312
+  ],
+  "items/01_library/reading_glasses": [
+   328,
+   145
+  ],
+  "items/01_library/red_glove": [
+   283,
+   292
+  ],
+  "items/01_library/torn_photo": [
+   265,
+   303
+  ],
+  "items/01_library/wax_seal_letter": [
+   311,
+   207
+  ],
+  "items/02_dining_room/birthday_candle": [
+   73,
+   284
+  ],
+  "items/02_dining_room/blue_balloon": [
+   191,
+   307
+  ],
+  "items/02_dining_room/burnt_fuse": [
+   286,
+   186
+  ],
+  "items/02_dining_room/cake_knife": [
+   277,
+   258
+  ],
+  "items/02_dining_room/champagne_glass": [
+   112,
+   290
+  ],
+  "items/02_dining_room/gift_box": [
+   273,
+   278
+  ],
+  "items/02_dining_room/party_hat": [
+   226,
+   298
+  ],
+  "items/02_dining_room/place_card": [
+   319,
+   196
+  ],
+  "items/02_dining_room/salt_shaker": [
+   181,
+   286
+  ],
+  "items/02_dining_room/silver_fork": [
+   222,
+   279
+  ],
+  "items/02_dining_room/stained_napkin": [
+   292,
+   269
+  ],
+  "items/02_dining_room/teacup_rose": [
+   291,
+   229
+  ],
+  "items/03_rose_bedroom/alarm_clock": [
+   252,
+   333
+  ],
+  "items/03_rose_bedroom/diary": [
+   335,
+   321
+  ],
+  "items/03_rose_bedroom/fake_pearls": [
+   361,
+   244
+  ],
+  "items/03_rose_bedroom/hair_brush": [
+   311,
+   321
+  ],
+  "items/03_rose_bedroom/hand_fan": [
+   384,
+   300
+  ],
+  "items/03_rose_bedroom/hot_water_bottle": [
+   251,
+   337
+  ],
+  "items/03_rose_bedroom/lipstick": [
+   199,
+   319
+  ],
+  "items/03_rose_bedroom/medicine_bottle": [
+   170,
+   313
+  ],
+  "items/03_rose_bedroom/music_box": [
+   281,
+   320
+  ],
+  "items/03_rose_bedroom/perfume_bottle": [
+   233,
+   321
+  ],
+  "items/03_rose_bedroom/red_glasses": [
+   358,
+   189
+  ],
+  "items/03_rose_bedroom/slippers": [
+   351,
+   278
+  ],
+  "items/04_kitchen/bakery_receipt": [
+   247,
+   312
+  ],
+  "items/04_kitchen/cheese_wedge": [
+   310,
+   251
+  ],
+  "items/04_kitchen/egg_timer": [
+   238,
+   293
+  ],
+  "items/04_kitchen/mouse_trap": [
+   352,
+   273
+  ],
+  "items/04_kitchen/oven_mitt": [
+   250,
+   313
+  ],
+  "items/04_kitchen/pepper_mill": [
+   148,
+   330
+  ],
+  "items/04_kitchen/pickle_jar": [
+   269,
+   310
+  ],
+  "items/04_kitchen/recipe_card": [
+   345,
+   240
+  ],
+  "items/04_kitchen/rolling_pin": [
+   344,
+   271
+  ],
+  "items/04_kitchen/tea_tin": [
+   248,
+   313
+  ],
+  "items/04_kitchen/whisk": [
+   315,
+   301
+  ],
+  "items/04_kitchen/wooden_spoon": [
+   329,
+   300
+  ],
+  "items/05_game_room/ace_card": [
+   203,
+   297
+  ],
+  "items/05_game_room/billiard_ball": [
+   257,
+   262
+  ],
+  "items/05_game_room/bow_tie": [
+   314,
+   233
+  ],
+  "items/05_game_room/cigar": [
+   313,
+   208
+  ],
+  "items/05_game_room/corkscrew": [
+   260,
+   296
+  ],
+  "items/05_game_room/dart": [
+   280,
+   275
+  ],
+  "items/05_game_room/dice": [
+   279,
+   269
+  ],
+  "items/05_game_room/golf_ball": [
+   232,
+   239
+  ],
+  "items/05_game_room/iou_note": [
+   300,
+   284
+  ],
+  "items/05_game_room/poker_chips": [
+   260,
+   283
+  ],
+  "items/05_game_room/trophy_cup": [
+   261,
+   301
+  ],
+  "items/05_game_room/whiskey_glass": [
+   258,
+   269
+  ],
+  "items/06_garage/broken_headlight": [
+   295,
+   283
+  ],
+  "items/06_garage/car_key": [
+   307,
+   272
+  ],
+  "items/06_garage/flashlight": [
+   335,
+   259
+  ],
+  "items/06_garage/jumper_cables": [
+   332,
+   292
+  ],
+  "items/06_garage/muddy_boot": [
+   293,
+   294
+  ],
+  "items/06_garage/oil_can": [
+   316,
+   291
+  ],
+  "items/06_garage/paint_can": [
+   330,
+   282
+  ],
+  "items/06_garage/rubber_duck": [
+   283,
+   276
+  ],
+  "items/06_garage/screwdriver": [
+   320,
+   293
+  ],
+  "items/06_garage/spark_plug": [
+   237,
+   297
+  ],
+  "items/06_garage/tow_receipt": [
+   283,
+   302
+  ],
+  "items/06_garage/wrench": [
+   303,
+   295
+  ],
+  "items/07_greenhouse/butterfly_pin": [
+   304,
+   226
+  ],
+  "items/07_greenhouse/flower_pot": [
+   270,
+   267
+  ],
+  "items/07_greenhouse/foxglove": [
+   256,
+   318
+  ],
+  "items/07_greenhouse/garden_trowel": [
+   267,
+   290
+  ],
+  "items/07_greenhouse/ghost_projector": [
+   305,
+   239
+  ],
+  "items/07_greenhouse/plant_label": [
+   235,
+   290
+  ],
+  "items/07_greenhouse/pruning_shears": [
+   285,
+   282
+  ],
+  "items/07_greenhouse/seed_packet": [
+   225,
+   290
+  ],
+  "items/07_greenhouse/snail": [
+   318,
+   182
+  ],
+  "items/07_greenhouse/spray_bottle": [
+   200,
+   299
+  ],
+  "items/07_greenhouse/tunnel_map": [
+   354,
+   276
+  ],
+  "items/07_greenhouse/watering_can": [
+   292,
+   234
+  ],
+  "items/08_garden/bird_nest": [
+   339,
+   278
+  ],
+  "items/08_garden/broken_phone": [
+   265,
+   300
+  ],
+  "items/08_garden/dog_bone": [
+   310,
+   204
+  ],
+  "items/08_garden/donut": [
+   267,
+   254
+  ],
+  "items/08_garden/ear_trumpet": [
+   304,
+   245
+  ],
+  "items/08_garden/garden_gnome": [
+   228,
+   315
+  ],
+  "items/08_garden/lantern": [
+   211,
+   316
+  ],
+  "items/08_garden/police_badge": [
+   271,
+   252
+  ],
+  "items/08_garden/rusty_padlock": [
+   219,
+   301
+  ],
+  "items/08_garden/shovel": [
+   269,
+   300
+  ],
+  "items/08_garden/velvet_pouch": [
+   311,
+   296
+  ],
+  "items/08_garden/white_sheet": [
+   280,
+   280
+  ],
+  "items/09_study/cheque": [
+   357,
+   203
+  ],
+  "items/09_study/fountain_pen": [
+   298,
+   286
+  ],
+  "items/09_study/ink_bottle": [
+   254,
+   285
+  ],
+  "items/09_study/ledger": [
+   366,
+   223
+  ],
+  "items/09_study/letter_opener": [
+   317,
+   278
+  ],
+  "items/09_study/paper_clip_chain": [
+   325,
+   222
+  ],
+  "items/09_study/rubber_stamp": [
+   225,
+   284
+  ],
+  "items/09_study/safe_dial": [
+   290,
+   301
+  ],
+  "items/09_study/second_will": [
+   345,
+   231
+  ],
+  "items/09_study/tape_recorder": [
+   339,
+   248
+  ],
+  "items/09_study/typewriter_ribbon": [
+   319,
+   194
+  ],
+  "items/09_study/vet_diploma": [
+   330,
+   293
+  ],
+  "items/10_wine_cellar/candle_stub": [
+   288,
+   223
+  ],
+  "items/10_wine_cellar/coin_sack": [
+   279,
+   278
+  ],
+  "items/10_wine_cellar/crowbar": [
+   294,
+   268
+  ],
+  "items/10_wine_cellar/dusty_bottle": [
+   138,
+   324
+  ],
+  "items/10_wine_cellar/food_tray": [
+   336,
+   198
+  ],
+  "items/10_wine_cellar/grape_bunch": [
+   239,
+   291
+  ],
+  "items/10_wine_cellar/iron_key": [
+   318,
+   281
+  ],
+  "items/10_wine_cellar/rat": [
+   293,
+   271
+  ],
+  "items/10_wine_cellar/rope": [
+   292,
+   246
+  ],
+  "items/10_wine_cellar/spider": [
+   297,
+   191
+  ],
+  "items/10_wine_cellar/white_butler_glove": [
+   296,
+   261
+  ],
+  "items/10_wine_cellar/wine_cork": [
+   221,
+   195
+  ],
+  "items/11_attic/baby_photo": [
+   237,
+   308
+  ],
+  "items/11_attic/fake_blood": [
+   155,
+   305
+  ],
+  "items/11_attic/gramophone": [
+   255,
+   310
+  ],
+  "items/11_attic/knitting_ball": [
+   276,
+   292
+  ],
+  "items/11_attic/love_letters": [
+   332,
+   257
+  ],
+  "items/11_attic/moth": [
+   348,
+   223
+  ],
+  "items/11_attic/old_camera": [
+   281,
+   294
+  ],
+  "items/11_attic/opera_glasses": [
+   314,
+   224
+  ],
+  "items/11_attic/teddy_bear": [
+   269,
+   310
+  ],
+  "items/11_attic/theater_mask": [
+   309,
+   280
+  ],
+  "items/11_attic/tin_soldier": [
+   114,
+   314
+  ],
+  "items/11_attic/wig": [
+   224,
+   309
+  ],
+  "items/12_secret_room/binoculars": [
+   329,
+   273
+  ],
+  "items/12_secret_room/crossword": [
+   324,
+   295
+  ],
+  "items/12_secret_room/headphones": [
+   291,
+   300
+  ],
+  "items/12_secret_room/pickle_brooch": [
+   318,
+   262
+  ],
+  "items/12_secret_room/pickle_sandwich": [
+   335,
+   249
+  ],
+  "items/12_secret_room/poison_vial": [
+   142,
+   288
+  ],
+  "items/12_secret_room/push_pins": [
+   277,
+   288
+  ],
+  "items/12_secret_room/red_string": [
+   269,
+   293
+  ],
+  "items/12_secret_room/remote_control": [
+   257,
+   303
+  ],
+  "items/12_secret_room/tea_thermos": [
+   200,
+   315
+  ],
+  "items/12_secret_room/video_tape": [
+   369,
+   244
+  ],
+  "items/12_secret_room/walkie_talkie": [
+   174,
+   324
+  ],
+  "items/13_chapel/black_hat": [
+   341,
+   300
+  ],
+  "items/13_chapel/cash_envelope": [
+   289,
+   270
+  ],
+  "items/13_chapel/church_bell": [
+   222,
+   276
+  ],
+  "items/13_chapel/collection_plate": [
+   336,
+   283
+  ],
+  "items/13_chapel/funeral_fan": [
+   245,
+   304
+  ],
+  "items/13_chapel/handkerchief": [
+   306,
+   272
+  ],
+  "items/13_chapel/headshot": [
+   293,
+   310
+  ],
+  "items/13_chapel/hymn_book": [
+   266,
+   282
+  ],
+  "items/13_chapel/mint_tin": [
+   299,
+   279
+  ],
+  "items/13_chapel/organ_pipe": [
+   222,
+   310
+  ],
+  "items/13_chapel/rosary_beads": [
+   246,
+   281
+  ],
+  "items/13_chapel/white_lily": [
+   272,
+   289
+  ],
+  "items/14_crypt/bat": [
+   305,
+   317
+  ],
+  "items/14_crypt/black_veil": [
+   280,
+   318
+  ],
+  "items/14_crypt/bone_key": [
+   286,
+   281
+  ],
+  "items/14_crypt/candle_lantern": [
+   217,
+   324
+  ],
+  "items/14_crypt/lizard": [
+   330,
+   247
+  ],
+  "items/14_crypt/old_crown": [
+   344,
+   223
+  ],
+  "items/14_crypt/pickaxe": [
+   281,
+   308
+  ],
+  "items/14_crypt/ring_box": [
+   281,
+   313
+  ],
+  "items/14_crypt/skull": [
+   269,
+   275
+  ],
+  "items/14_crypt/stone_angel": [
+   258,
+   322
+  ],
+  "items/14_crypt/torch": [
+   152,
+   315
+  ],
+  "items/14_crypt/urn": [
+   228,
+   317
+  ],
+  "items/15_ballroom/cocktail": [
+   224,
+   299
+  ],
+  "items/15_ballroom/crystal_drop": [
+   163,
+   298
+  ],
+  "items/15_ballroom/cufflink": [
+   323,
+   198
+  ],
+  "items/15_ballroom/cut_rope": [
+   294,
+   253
+  ],
+  "items/15_ballroom/dance_shoe": [
+   295,
+   269
+  ],
+  "items/15_ballroom/feather_mask": [
+   337,
+   312
+  ],
+  "items/15_ballroom/metronome": [
+   236,
+   314
+  ],
+  "items/15_ballroom/opera_glove": [
+   327,
+   298
+  ],
+  "items/15_ballroom/pony_mask": [
+   279,
+   305
+  ],
+  "items/15_ballroom/raffle_drum": [
+   330,
+   257
+  ],
+  "items/15_ballroom/trumpet": [
+   354,
+   208
+  ],
+  "items/15_ballroom/violin": [
+   291,
+   321
+  ],
+  "items/16_clock_tower/brass_gear": [
+   297,
+   295
+  ],
+  "items/16_clock_tower/clock_hand": [
+   301,
+   291
+  ],
+  "items/16_clock_tower/cuckoo_bird": [
+   287,
+   292
+  ],
+  "items/16_clock_tower/grease_can": [
+   342,
+   281
+  ],
+  "items/16_clock_tower/hourglass": [
+   192,
+   305
+  ],
+  "items/16_clock_tower/leather_goggles": [
+   351,
+   264
+  ],
+  "items/16_clock_tower/lemon_drops": [
+   319,
+   283
+  ],
+  "items/16_clock_tower/owl_feather": [
+   293,
+   299
+  ],
+  "items/16_clock_tower/paper_plane": [
+   348,
+   255
+  ],
+  "items/16_clock_tower/pigeon_egg": [
+   207,
+   259
+  ],
+  "items/16_clock_tower/tool_roll": [
+   370,
+   241
+  ],
+  "items/16_clock_tower/wind_up_key": [
+   315,
+   304
+  ],
+  "items/17_pickle_factory/biscuit_bow": [
+   259,
+   135
+  ],
+  "items/17_pickle_factory/dill_bunch": [
+   304,
+   310
+  ],
+  "items/17_pickle_factory/garlic": [
+   265,
+   301
+  ],
+  "items/17_pickle_factory/giant_pickle": [
+   242,
+   320
+  ],
+  "items/17_pickle_factory/hard_hat": [
+   314,
+   231
+  ],
+  "items/17_pickle_factory/jar_lid": [
+   286,
+   194
+  ],
+  "items/17_pickle_factory/lunch_box": [
+   320,
+   287
+  ],
+  "items/17_pickle_factory/pressure_gauge": [
+   241,
+   293
+  ],
+  "items/17_pickle_factory/rubber_gloves": [
+   289,
+   300
+  ],
+  "items/17_pickle_factory/shoe_buckle": [
+   274,
+   255
+  ],
+  "items/17_pickle_factory/valve_wheel": [
+   275,
+   283
+  ],
+  "items/17_pickle_factory/whistle": [
+   271,
+   280
+  ],
+  "items/18_servants_passage/broom": [
+   306,
+   299
+  ],
+  "items/18_servants_passage/clothes_pin": [
+   314,
+   254
+  ],
+  "items/18_servants_passage/dumbwaiter_rope": [
+   339,
+   243
+  ],
+  "items/18_servants_passage/feather_duster": [
+   294,
+   296
+  ],
+  "items/18_servants_passage/iron": [
+   303,
+   280
+  ],
+  "items/18_servants_passage/laundry_soap": [
+   295,
+   208
+  ],
+  "items/18_servants_passage/light_bulb": [
+   183,
+   284
+  ],
+  "items/18_servants_passage/mouse_house": [
+   311,
+   284
+  ],
+  "items/18_servants_passage/servant_bell": [
+   198,
+   282
+  ],
+  "items/18_servants_passage/sewing_kit": [
+   300,
+   290
+  ],
+  "items/18_servants_passage/sock": [
+   231,
+   275
+  ],
+  "items/18_servants_passage/wedding_photo": [
+   334,
+   298
+  ]
+ }
+}

@@ -1,0 +1,133 @@
+name: everyone_lied
+description: "Everyone Lied: a comedy hidden-object mystery."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.13.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.3.0
+  audioplayers: ^6.8.1
+  flutter_tts: ^4.2.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: Playfair
+      fonts:
+        - asset: assets/fonts/PlayfairDisplay-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/PlayfairDisplay-BoldItalic.ttf
+          weight: 700
+          style: italic
+        - asset: assets/fonts/PlayfairDisplay-Black.ttf
+          weight: 900
+    - family: Nunito
+      fonts:
+        - asset: assets/fonts/Nunito-600.ttf
+          weight: 600
+        - asset: assets/fonts/Nunito-700.ttf
+          weight: 700
+        - asset: assets/fonts/Nunito-800.ttf
+          weight: 800
+    - family: Lilita
+      fonts:
+        - asset: assets/fonts/LilitaOne-Regular.ttf
+    - family: Elite
+      fonts:
+        - asset: assets/fonts/SpecialElite.ttf
+    - family: Caveat
+      fonts:
+        - asset: assets/fonts/Caveat-700.ttf
+          weight: 700
+  assets:
+    - assets/manifest.json
+    - assets/data/
+    - assets/audio/
+    - assets/anim/bea_act/
+    - assets/anim/biscuit_bark/
+    - assets/anim/biscuit_dance/
+    - assets/anim/biscuit_run/
+    - assets/anim/biscuit_sleep/
+    - assets/anim/biscuit_sniff/
+    - assets/anim/biscuit_suspicious/
+    - assets/anim/biscuit_walk/
+    - assets/anim/boone_act/
+    - assets/anim/chet_act/
+    - assets/anim/couple_waltz/
+    - assets/anim/dolly_act/
+    - assets/anim/duke_act/
+    - assets/anim/grubb_act/
+    - assets/anim/marsh_act/
+    - assets/anim/nell_cheer/
+    - assets/anim/nell_search/
+    - assets/anim/nell_shock/
+    - assets/anim/nell_sneak/
+    - assets/anim/nell_walk/
+    - assets/anim/pemberton_act/
+    - assets/anim/pickle_dance/
+    - assets/anim/pony_sneak/
+    - assets/anim/preston_act/
+    - assets/anim/rat_run/
+    - assets/anim/rose_act/
+    - assets/anim/vivian_act/
+    - assets/characters/bea/
+    - assets/characters/boone/
+    - assets/characters/chet/
+    - assets/characters/dolly/
+    - assets/characters/duke/
+    - assets/characters/grubb/
+    - assets/characters/marsh/
+    - assets/characters/nell/
+    - assets/characters/pemberton/
+    - assets/characters/pony/
+    - assets/characters/preston/
+    - assets/characters/rose/
+    - assets/characters/vivian/
+    - assets/clues/
+    - assets/fx/cake_splat/
+    - assets/fx/candle_flame/
+    - assets/fx/chest_open/
+    - assets/fx/clue_found/
+    - assets/fx/coin_spin/
+    - assets/fx/confetti/
+    - assets/fx/crow/
+    - assets/fx/door_open/
+    - assets/fx/fireplace/
+    - assets/fx/ghost/
+    - assets/fx/letter_open/
+    - assets/fx/lie_mask/
+    - assets/fx/lightning/
+    - assets/fx/moth/
+    - assets/fx/smoke_poof/
+    - assets/fx/sparkle/
+    - assets/fx/steam/
+    - assets/items/01_library/
+    - assets/items/02_dining_room/
+    - assets/items/03_rose_bedroom/
+    - assets/items/04_kitchen/
+    - assets/items/05_game_room/
+    - assets/items/06_garage/
+    - assets/items/07_greenhouse/
+    - assets/items/08_garden/
+    - assets/items/09_study/
+    - assets/items/10_wine_cellar/
+    - assets/items/11_attic/
+    - assets/items/12_secret_room/
+    - assets/items/13_chapel/
+    - assets/items/14_crypt/
+    - assets/items/15_ballroom/
+    - assets/items/16_clock_tower/
+    - assets/items/17_pickle_factory/
+    - assets/items/18_servants_passage/
+    - assets/rooms/
+    - assets/scenes/
+    - assets/ui/
