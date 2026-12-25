@@ -144,7 +144,7 @@ class _Settings extends StatelessWidget {
       title: 'Settings',
       child: Column(mainAxisSize: MainAxisSize.min, children: [
         GameButton(game.music ? 'Music: on' : 'Music: off', icon: game.music ? 'sound_on' : 'sound_off', wide: true, tone: game.music ? Tone.green : Tone.dark, onTap: game.toggleMusic),
-        GameButton(game.narrator ? 'Narrator: on' : 'Narrator: off', icon: 'chat', wide: true, tone: game.narrator ? Tone.green : Tone.dark, onTap: () {
+        GameButton(game.narrator ? 'Voices: on' : 'Voices: off', icon: 'chat', wide: true, tone: game.narrator ? Tone.green : Tone.dark, onTap: () {
           game.toggleNarrator();
           if (!game.narrator) Sound.hush();
         }),

@@ -2,7 +2,7 @@ import 'dart:ui' show Rect;
 import '../core/models.dart';
 
 const _moth = 'fx/moth', _rat = 'anim/rat_run', _crow = 'fx/crow', _ghost = 'fx/ghost', _pony = 'anim/pony_sneak';
-const _grounds = 'ui/map_grounds';
+const _grounds = 'ui/map_grounds', _ship = 'ui/map_ship';
 
 const _rooms = <Room>[
   Room('01_library', 'The Library', ['pearl_earring', 'torn_photo'], mapX: 0.39, mapY: 0.452, area: Rect.fromLTRB(135, 612, 580, 842), hook: 'Ten thousand books and one very nervous fireplace.', visitors: [Visitor(_moth, from: (.60, .30), to: (.82, .20), size: .07, wobble: .04)]),
@@ -23,6 +23,12 @@ const _rooms = <Room>[
   Room('16_clock_tower', 'The Clock Tower', ['lemon_drops'], mapX: 0.748, mapY: 0.355, area: Rect.fromLTRB(592, 262, 818, 678), hook: 'Two hundred steps up. One very fast way down.', map: _grounds, visitors: [Visitor(_crow, from: (-.2, .20), to: (1.2, .13), size: .18, seconds: 6, pause: 11, wobble: .02), Visitor(_pony, from: (-.3, .89), to: (1.3, .89), size: .34, seconds: 11, pause: 24)]),
   Room('17_pickle_factory', 'The Old Pickle Factory', ['shoe_buckle', 'biscuit_bow'], mapX: 0.257, mapY: 0.317, area: Rect.fromLTRB(50, 333, 435, 613), hook: 'They have my dog. I have a flashlight and no plan.', map: _grounds, visitors: [Visitor(_rat, from: (1.1, .87), to: (-.1, .87), size: .15, seconds: 4, pause: 15), Visitor(_pony, from: (-.3, .87), to: (1.3, .87), size: .32, seconds: 12, pause: 26)]),
   Room('18_servants_passage', 'The Secret Passage', ['dumbwaiter_rope', 'wedding_photo'], mapX: 0.74, mapY: 0.773, area: Rect.fromLTRB(532, 1145, 863, 1375), hook: 'The walls have ears. Also stairs.', map: _grounds, visitors: [Visitor(_rat, from: (-.1, .87), to: (1.1, .87), size: .15, seconds: 4, pause: 12)]),
+  Room('19_sun_deck', 'The Sun Deck', ['grappling_hook', 'duke_scarf', 'gold_button'], mapX: 0.5, mapY: 0.335, area: Rect.fromLTRB(48, 392, 896, 592), hook: 'The shrimp is fine. The groom is missing.', map: _ship, visitors: [Visitor(_crow, from: (-.2, .16), to: (1.2, .10), size: .18, seconds: 6, pause: 10, wobble: .02)]),
+  Room('20_bridal_suite', 'The Bridal Suite', ['duke_vows', 'wig_glue'], mapX: 0.33, mapY: 0.672, area: Rect.fromLTRB(62, 915, 882, 1163), hook: 'Two pillows. One suspect. Zero husbands.', map: _ship, visitors: [Visitor(_moth, from: (.12, .28), to: (.88, .34), size: .06, wobble: .04)]),
+  Room('21_casino', 'The Casino', ['poker_chips', 'marked_card'], mapX: 0.27, mapY: 0.505, area: Rect.fromLTRB(50, 618, 420, 885), hook: 'The house always wins. This house floats.', map: _ship, visitors: [Visitor(_moth, from: (.30, .20), to: (.72, .16), size: .06, wobble: .03)]),
+  Room('22_theater', 'The Theater', ['paper_crown', 'stage_rope'], mapX: 0.75, mapY: 0.505, area: Rect.fromLTRB(522, 618, 885, 885), hook: 'Every seat is empty. Somebody still clapped.', map: _ship, visitors: [Visitor(_moth, from: (.40, .22), to: (.62, .30), size: .06, wobble: .03), Visitor(_rat, from: (-.1, .87), to: (1.1, .87), size: .15, seconds: 4, pause: 15)]),
+  Room('23_bridge', 'The Bridge', ['insurance_policy', 'prison_postcard', 'guest_book'], mapX: 0.5, mapY: 0.205, area: Rect.fromLTRB(290, 200, 660, 374), hook: 'Nobody is driving. I checked twice. Then I screamed.', map: _ship, visitors: [Visitor(_moth, from: (.14, .24), to: (.34, .20), size: .06, wobble: .03)]),
+  Room('24_engine_room', 'The Engine Room', ['valve_handle', 'letter_bundle', 'baby_bracelet'], mapX: 0.5, mapY: 0.872, area: Rect.fromLTRB(92, 1190, 850, 1506), hook: 'It is hot, it is loud, and it is filling up.', map: _ship, visitors: [Visitor(_rat, from: (1.1, .87), to: (-.1, .87), size: .15, seconds: 3, pause: 9)]),
 ];
 
 final Map<String, Room> rooms = {for (final r in _rooms) r.id: r};
@@ -46,5 +52,35 @@ const _names = {
   'white_butler_glove': 'White glove',
   'grape_bunch': 'Grapes',
   'coin_sack': 'Sack of coins',
+  'duke_scarf': 'Torn scarf',
+  'bow_heels': 'Wedding shoe',
+  'cake_groom': 'Cake topper',
+  'sun_glasses': 'Sunglasses',
+  'deck_mop': 'Mop',
+  'duke_vows': 'Wedding vows',
+  'perfume_atomizer': 'Perfume',
+  'love_birds': 'Lovebirds',
+  'satin_slipper': 'Fluffy slipper',
+  'silver_bucket': 'Champagne bucket',
+  'pillow_mint': 'Chocolate mint',
+  'marked_card': 'Four aces',
+  'dice_pair': 'Dice',
+  'lucky_foot': 'Lucky charm',
+  'visor': 'Dealer visor',
+  'slot_cherry': 'Cherries',
+  'cocktail_umbrella': 'Tiny umbrella',
+  'stage_rope': 'Cut sandbag',
+  'comedy_mask': 'Smiling mask',
+  'makeup_brush': 'Makeup brush',
+  'wood_sword': 'Toy sword',
+  'rose_stem': 'Red rose',
+  'spotlight_bulb': 'Stage bulb',
+  'ruff_collar': 'Ruffled collar',
+  'ship_bottle': 'Ship in a bottle',
+  'foghorn': 'Fog horn',
+  'captain_mug': 'Anchor mug',
+  'parrot_figure': 'Wooden parrot',
+  'baby_bracelet': 'Tiny bracelet',
+  'spanner': 'Wrench',
 };
 String itemName(String id) => _names[id] ?? '${id[0].toUpperCase()}${id.substring(1).replaceAll('_', ' ')}';

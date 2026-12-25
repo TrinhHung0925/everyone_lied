@@ -13,6 +13,8 @@ const cast = <String, Person>{
   'grubb': Person('grubb', 'Mr. Grubb', 'The family lawyer', wrong: ['Objection, my dear. On grounds of pity.', 'That will be ninety dollars.', 'Charming. Irrelevant, but charming.']),
   'boone': Person('boone', 'Sheriff Boone', 'The law, technically', wrong: ['I\'m gonna write that down as "no".', 'That evidence? Or lunch?', 'Case closed. Oh, you\'re still going.']),
   'duke': Person('duke', 'Duke', 'The husband. Allegedly.', wrong: ['Bravo. What is it?', 'I don\'t know that prop, child.', 'Try it again. With feeling.']),
+  'violet': Person('violet', 'Violet', 'The twin nobody mentioned', wrong: ['That\'s nice, lampshade. Put it back.', 'I\'ve wrestled sharks with better questions.', 'Is that evidence, or did the dog bring it?']),
+  'captain': Person('captain', 'Captain Cross', 'Tall, tan, trustworthy', wrong: ['Charming. But no.', 'I\'d frame that. As a mistake.', 'You\'re cute when you\'re wrong.']),
   'pony': Person('pony', 'The Pony', 'Nobody knows'),
 };
 

@@ -72,6 +72,14 @@
   "anim/boone_act/06.webp",
   "anim/boone_act/07.webp",
   "anim/boone_act/08.webp",
+  "anim/captain_act/01.webp",
+  "anim/captain_act/02.webp",
+  "anim/captain_act/03.webp",
+  "anim/captain_act/04.webp",
+  "anim/captain_act/05.webp",
+  "anim/captain_act/06.webp",
+  "anim/captain_act/07.webp",
+  "anim/captain_act/08.webp",
   "anim/chet_act/01.webp",
   "anim/chet_act/02.webp",
   "anim/chet_act/03.webp",
@@ -208,6 +216,14 @@
   "anim/rose_act/06.webp",
   "anim/rose_act/07.webp",
   "anim/rose_act/08.webp",
+  "anim/violet_act/01.webp",
+  "anim/violet_act/02.webp",
+  "anim/violet_act/03.webp",
+  "anim/violet_act/04.webp",
+  "anim/violet_act/05.webp",
+  "anim/violet_act/06.webp",
+  "anim/violet_act/07.webp",
+  "anim/violet_act/08.webp",
   "anim/vivian_act/01.webp",
   "anim/vivian_act/02.webp",
   "anim/vivian_act/03.webp",
@@ -232,6 +248,14 @@
   "characters/boone/shocked.webp",
   "characters/boone/smug.webp",
   "characters/boone/talk.webp",
+  "characters/captain/angry.webp",
+  "characters/captain/caught.webp",
+  "characters/captain/fake_smile.webp",
+  "characters/captain/neutral.webp",
+  "characters/captain/sad.webp",
+  "characters/captain/shocked.webp",
+  "characters/captain/smug.webp",
+  "characters/captain/talk.webp",
   "characters/chet/angry.webp",
   "characters/chet/caught.webp",
   "characters/chet/fake_smile.webp",
@@ -308,6 +332,14 @@
   "characters/rose/shocked.webp",
   "characters/rose/smug.webp",
   "characters/rose/talk.webp",
+  "characters/violet/angry.webp",
+  "characters/violet/caught.webp",
+  "characters/violet/fake_smile.webp",
+  "characters/violet/neutral.webp",
+  "characters/violet/sad.webp",
+  "characters/violet/shocked.webp",
+  "characters/violet/smug.webp",
+  "characters/violet/talk.webp",
   "characters/vivian/angry.webp",
   "characters/vivian/caught.webp",
   "characters/vivian/fake_smile.webp",
@@ -316,6 +348,7 @@
   "characters/vivian/shocked.webp",
   "characters/vivian/smug.webp",
   "characters/vivian/talk.webp",
+  "clues/baby_bracelet.webp",
   "clues/baby_photo.webp",
   "clues/bakery_receipt.webp",
   "clues/biscuit_bow.webp",
@@ -327,14 +360,22 @@
   "clues/cash_envelope.webp",
   "clues/cracked_phone.webp",
   "clues/cut_rope.webp",
+  "clues/duke_scarf.webp",
+  "clues/duke_vows.webp",
   "clues/dumbwaiter_rope.webp",
   "clues/fake_pearls.webp",
   "clues/food_tray.webp",
   "clues/foxglove.webp",
   "clues/ghost_sheet.webp",
+  "clues/gold_button.webp",
+  "clues/grappling_hook.webp",
+  "clues/guest_book.webp",
   "clues/headshot.webp",
+  "clues/insurance_policy.webp",
   "clues/iou_note.webp",
   "clues/lemon_drops.webp",
+  "clues/letter_bundle.webp",
+  "clues/marked_card.webp",
   "clues/medicine_bottle.webp",
   "clues/mustard_bow_tie.webp",
   "clues/opera_glove.webp",
@@ -342,11 +383,13 @@
   "clues/poison_vial.webp",
   "clues/police_notebook.webp",
   "clues/pony_mask.webp",
+  "clues/prison_postcard.webp",
   "clues/ransom_note.webp",
   "clues/rose_teacup.webp",
   "clues/second_will.webp",
   "clues/shoe_buckle.webp",
   "clues/stage_blood.webp",
+  "clues/stage_rope.webp",
   "clues/tea_tin.webp",
   "clues/torn_cheque.webp",
   "clues/trust_ledger.webp",
@@ -354,6 +397,7 @@
   "clues/vet_diploma.webp",
   "clues/video_tape.webp",
   "clues/wedding_photo.webp",
+  "clues/wig_glue.webp",
   "clues/wig_stand.webp",
   "fx/cake_splat/01.webp",
   "fx/cake_splat/02.webp",
@@ -707,6 +751,78 @@
   "items/18_servants_passage/sewing_kit.webp",
   "items/18_servants_passage/sock.webp",
   "items/18_servants_passage/wedding_photo.webp",
+  "items/19_sun_deck/binoculars.webp",
+  "items/19_sun_deck/bow_heels.webp",
+  "items/19_sun_deck/cake_groom.webp",
+  "items/19_sun_deck/deck_mop.webp",
+  "items/19_sun_deck/duke_scarf.webp",
+  "items/19_sun_deck/gold_button.webp",
+  "items/19_sun_deck/grappling_hook.webp",
+  "items/19_sun_deck/life_ring.webp",
+  "items/19_sun_deck/seagull.webp",
+  "items/19_sun_deck/starfish.webp",
+  "items/19_sun_deck/sun_glasses.webp",
+  "items/19_sun_deck/wedding_bouquet.webp",
+  "items/20_bridal_suite/duke_vows.webp",
+  "items/20_bridal_suite/garter.webp",
+  "items/20_bridal_suite/hair_rollers.webp",
+  "items/20_bridal_suite/love_birds.webp",
+  "items/20_bridal_suite/music_box.webp",
+  "items/20_bridal_suite/perfume_atomizer.webp",
+  "items/20_bridal_suite/pillow_mint.webp",
+  "items/20_bridal_suite/satin_slipper.webp",
+  "items/20_bridal_suite/seashell.webp",
+  "items/20_bridal_suite/silver_bucket.webp",
+  "items/20_bridal_suite/sleep_mask.webp",
+  "items/20_bridal_suite/wig_glue.webp",
+  "items/21_casino/cigar_box.webp",
+  "items/21_casino/cocktail_umbrella.webp",
+  "items/21_casino/dice_pair.webp",
+  "items/21_casino/gold_tooth.webp",
+  "items/21_casino/lucky_foot.webp",
+  "items/21_casino/marked_card.webp",
+  "items/21_casino/martini.webp",
+  "items/21_casino/matches.webp",
+  "items/21_casino/poker_chips.webp",
+  "items/21_casino/roulette_ball.webp",
+  "items/21_casino/slot_cherry.webp",
+  "items/21_casino/visor.webp",
+  "items/22_theater/ballet_shoe.webp",
+  "items/22_theater/comedy_mask.webp",
+  "items/22_theater/fake_mustache.webp",
+  "items/22_theater/makeup_brush.webp",
+  "items/22_theater/opera_glasses.webp",
+  "items/22_theater/paper_crown.webp",
+  "items/22_theater/rose_stem.webp",
+  "items/22_theater/rubber_chicken.webp",
+  "items/22_theater/ruff_collar.webp",
+  "items/22_theater/spotlight_bulb.webp",
+  "items/22_theater/stage_rope.webp",
+  "items/22_theater/wood_sword.webp",
+  "items/23_bridge/captain_mug.webp",
+  "items/23_bridge/compass.webp",
+  "items/23_bridge/foghorn.webp",
+  "items/23_bridge/guest_book.webp",
+  "items/23_bridge/insurance_policy.webp",
+  "items/23_bridge/parrot_figure.webp",
+  "items/23_bridge/prison_postcard.webp",
+  "items/23_bridge/rolled_chart.webp",
+  "items/23_bridge/sextant.webp",
+  "items/23_bridge/ship_bottle.webp",
+  "items/23_bridge/signal_flag.webp",
+  "items/23_bridge/spyglass.webp",
+  "items/24_engine_room/baby_bracelet.webp",
+  "items/24_engine_room/coal_shovel.webp",
+  "items/24_engine_room/crab.webp",
+  "items/24_engine_room/fish.webp",
+  "items/24_engine_room/letter_bundle.webp",
+  "items/24_engine_room/oil_can.webp",
+  "items/24_engine_room/oil_lamp.webp",
+  "items/24_engine_room/rubber_duck.webp",
+  "items/24_engine_room/spanner.webp",
+  "items/24_engine_room/steam_whistle.webp",
+  "items/24_engine_room/valve_handle.webp",
+  "items/24_engine_room/work_boot.webp",
   "rooms/01_library.webp",
   "rooms/02_dining_room.webp",
   "rooms/03_rose_bedroom.webp",
@@ -725,7 +841,17 @@
   "rooms/16_clock_tower.webp",
   "rooms/17_pickle_factory.webp",
   "rooms/18_servants_passage.webp",
+  "rooms/19_sun_deck.webp",
+  "rooms/20_bridal_suite.webp",
+  "rooms/21_casino.webp",
+  "rooms/22_theater.webp",
+  "rooms/23_bridge.webp",
+  "rooms/24_engine_room.webp",
+  "scenes/aground.webp",
   "scenes/ball.webp",
+  "scenes/beach_wedding.webp",
+  "scenes/brig.webp",
+  "scenes/captain_reveal.webp",
   "scenes/ch1_1_arrival.webp",
   "scenes/ch1_2_toast.webp",
   "scenes/ch1_3_cake.webp",
@@ -761,18 +887,28 @@
   "scenes/end_grubb_wins.webp",
   "scenes/end_nell_lied.webp",
   "scenes/end_true.webp",
+  "scenes/end_two.webp",
   "scenes/end_wrong_vivian.webp",
+  "scenes/flood.webp",
   "scenes/funeral.webp",
   "scenes/guest_photo.webp",
   "scenes/ham.webp",
   "scenes/husband.webp",
+  "scenes/im_rose.webp",
+  "scenes/lear.webp",
+  "scenes/moonlit.webp",
+  "scenes/mother.webp",
+  "scenes/objection.webp",
+  "scenes/overboard.webp",
   "scenes/pantry.webp",
   "scenes/pony_balcony.webp",
   "scenes/ransom.webp",
   "scenes/reno.webp",
   "scenes/reunion.webp",
+  "scenes/stage_light.webp",
   "scenes/title.webp",
   "scenes/vat.webp",
+  "scenes/wedding.webp",
   "ui/accuse.webp",
   "ui/app_icon.webp",
   "ui/arrow_left.webp",
@@ -806,6 +942,7 @@
   "ui/map.webp",
   "ui/map_grounds.webp",
   "ui/map_mansion.webp",
+  "ui/map_ship.webp",
   "ui/name_tag.webp",
   "ui/notebook.webp",
   "ui/paper_note.webp",
@@ -1001,6 +1138,14 @@
    "frames": 8
   },
   "anim/couple_waltz": {
+   "fps": 7,
+   "frames": 8
+  },
+  "anim/violet_act": {
+   "fps": 7,
+   "frames": 8
+  },
+  "anim/captain_act": {
    "fps": 7,
    "frames": 8
   }
@@ -1869,6 +2014,294 @@
   "items/18_servants_passage/wedding_photo": [
    334,
    298
+  ],
+  "items/19_sun_deck/binoculars": [
+   342,
+   246
+  ],
+  "items/19_sun_deck/bow_heels": [
+   309,
+   277
+  ],
+  "items/19_sun_deck/cake_groom": [
+   127,
+   315
+  ],
+  "items/19_sun_deck/deck_mop": [
+   222,
+   322
+  ],
+  "items/19_sun_deck/duke_scarf": [
+   304,
+   313
+  ],
+  "items/19_sun_deck/gold_button": [
+   239,
+   242
+  ],
+  "items/19_sun_deck/grappling_hook": [
+   289,
+   305
+  ],
+  "items/19_sun_deck/life_ring": [
+   297,
+   303
+  ],
+  "items/19_sun_deck/seagull": [
+   304,
+   309
+  ],
+  "items/19_sun_deck/starfish": [
+   299,
+   286
+  ],
+  "items/19_sun_deck/sun_glasses": [
+   347,
+   157
+  ],
+  "items/19_sun_deck/wedding_bouquet": [
+   301,
+   315
+  ],
+  "items/20_bridal_suite/duke_vows": [
+   324,
+   254
+  ],
+  "items/20_bridal_suite/garter": [
+   340,
+   199
+  ],
+  "items/20_bridal_suite/hair_rollers": [
+   316,
+   242
+  ],
+  "items/20_bridal_suite/love_birds": [
+   317,
+   218
+  ],
+  "items/20_bridal_suite/music_box": [
+   267,
+   300
+  ],
+  "items/20_bridal_suite/perfume_atomizer": [
+   273,
+   270
+  ],
+  "items/20_bridal_suite/pillow_mint": [
+   293,
+   265
+  ],
+  "items/20_bridal_suite/satin_slipper": [
+   334,
+   219
+  ],
+  "items/20_bridal_suite/seashell": [
+   303,
+   252
+  ],
+  "items/20_bridal_suite/silver_bucket": [
+   270,
+   276
+  ],
+  "items/20_bridal_suite/sleep_mask": [
+   339,
+   204
+  ],
+  "items/20_bridal_suite/wig_glue": [
+   302,
+   234
+  ],
+  "items/21_casino/cigar_box": [
+   314,
+   226
+  ],
+  "items/21_casino/cocktail_umbrella": [
+   292,
+   296
+  ],
+  "items/21_casino/dice_pair": [
+   269,
+   247
+  ],
+  "items/21_casino/gold_tooth": [
+   184,
+   234
+  ],
+  "items/21_casino/lucky_foot": [
+   289,
+   287
+  ],
+  "items/21_casino/marked_card": [
+   348,
+   209
+  ],
+  "items/21_casino/martini": [
+   235,
+   301
+  ],
+  "items/21_casino/matches": [
+   272,
+   305
+  ],
+  "items/21_casino/poker_chips": [
+   204,
+   293
+  ],
+  "items/21_casino/roulette_ball": [
+   178,
+   233
+  ],
+  "items/21_casino/slot_cherry": [
+   268,
+   275
+  ],
+  "items/21_casino/visor": [
+   326,
+   241
+  ],
+  "items/22_theater/ballet_shoe": [
+   327,
+   311
+  ],
+  "items/22_theater/comedy_mask": [
+   255,
+   301
+  ],
+  "items/22_theater/fake_mustache": [
+   341,
+   113
+  ],
+  "items/22_theater/makeup_brush": [
+   310,
+   319
+  ],
+  "items/22_theater/opera_glasses": [
+   319,
+   301
+  ],
+  "items/22_theater/paper_crown": [
+   287,
+   240
+  ],
+  "items/22_theater/rose_stem": [
+   273,
+   319
+  ],
+  "items/22_theater/rubber_chicken": [
+   146,
+   334
+  ],
+  "items/22_theater/ruff_collar": [
+   355,
+   250
+  ],
+  "items/22_theater/spotlight_bulb": [
+   218,
+   318
+  ],
+  "items/22_theater/stage_rope": [
+   346,
+   296
+  ],
+  "items/22_theater/wood_sword": [
+   327,
+   301
+  ],
+  "items/23_bridge/captain_mug": [
+   299,
+   267
+  ],
+  "items/23_bridge/compass": [
+   240,
+   303
+  ],
+  "items/23_bridge/foghorn": [
+   349,
+   191
+  ],
+  "items/23_bridge/guest_book": [
+   364,
+   292
+  ],
+  "items/23_bridge/insurance_policy": [
+   300,
+   297
+  ],
+  "items/23_bridge/parrot_figure": [
+   205,
+   307
+  ],
+  "items/23_bridge/prison_postcard": [
+   347,
+   276
+  ],
+  "items/23_bridge/rolled_chart": [
+   351,
+   263
+  ],
+  "items/23_bridge/sextant": [
+   313,
+   299
+  ],
+  "items/23_bridge/ship_bottle": [
+   340,
+   178
+  ],
+  "items/23_bridge/signal_flag": [
+   256,
+   286
+  ],
+  "items/23_bridge/spyglass": [
+   339,
+   281
+  ],
+  "items/24_engine_room/baby_bracelet": [
+   265,
+   204
+  ],
+  "items/24_engine_room/coal_shovel": [
+   313,
+   286
+  ],
+  "items/24_engine_room/crab": [
+   316,
+   225
+  ],
+  "items/24_engine_room/fish": [
+   276,
+   224
+  ],
+  "items/24_engine_room/letter_bundle": [
+   332,
+   245
+  ],
+  "items/24_engine_room/oil_can": [
+   318,
+   268
+  ],
+  "items/24_engine_room/oil_lamp": [
+   187,
+   316
+  ],
+  "items/24_engine_room/rubber_duck": [
+   240,
+   292
+  ],
+  "items/24_engine_room/spanner": [
+   312,
+   281
+  ],
+  "items/24_engine_room/steam_whistle": [
+   163,
+   302
+  ],
+  "items/24_engine_room/valve_handle": [
+   286,
+   287
+  ],
+  "items/24_engine_room/work_boot": [
+   275,
+   284
   ]
  }
 }

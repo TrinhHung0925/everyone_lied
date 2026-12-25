@@ -41,11 +41,12 @@ class _DialoguePlayerState extends State<DialoguePlayer> with TickerProviderStat
 
   static const _voices = {'chet': 'low', 'pemberton': 'low', 'grubb': 'low', 'boone': 'low', 'marsh': 'low', 'rose': 'high', 'vivian': 'high', 'dolly': 'high', 'duke': 'low'};
   int _spoken = 0;
+  bool _aloud = false;
 
-  /// A tiny blip every few letters, lower or higher for each person.
+  /// With voices off: a tiny blip every few letters, lower or higher for each person.
   void _voice() {
     final who = _line.who;
-    if (who == null || !_type.isAnimating) return;
+    if (who == null || _aloud || !_type.isAnimating) return;
     final at = (_line.text.length * _type.value).floor() ~/ 4;
     if (at == _spoken) return;
     _spoken = at;
@@ -74,10 +75,10 @@ class _DialoguePlayerState extends State<DialoguePlayer> with TickerProviderStat
   void _start() {
     _spoken = 0;
     _cue();
-    // Narrated lines appear at the speed of the voice.
-    final voice = _line.who == null ? Sound.say(_line.text) : null;
-    if (_line.who != null) Sound.hush();
-    _type.duration = Duration(milliseconds: voice == null ? 220 + _line.text.length * 26 : (voice * 920).round());
+    // Words appear at the speed of the voice.
+    final voice = Sound.say(_line.text, _line.who);
+    _aloud = voice != null;
+    _type.duration = Duration(milliseconds: voice == null ? 220 + _line.text.length * 26 : (voice * 900).round());
     _type.forward(from: 0);
   }
 

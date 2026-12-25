@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import '../core/assets.dart';
 import '../core/models.dart';
+import '../core/sound.dart';
 import '../core/theme.dart';
 import '../widgets/ambient.dart';
 import '../widgets/character.dart';
@@ -92,16 +93,34 @@ class _ChoiceSceneState extends State<ChoiceScene> {
   }
 }
 
-class ChoiceView extends StatelessWidget {
+class ChoiceView extends StatefulWidget {
   const ChoiceView({super.key, required this.art, required this.prompt, required this.options, required this.onPick});
   final String art;
   final Line prompt;
   final List<Option> options;
   final ValueChanged<Option> onPick;
+  @override
+  State<ChoiceView> createState() => _ChoiceViewState();
+}
+
+class _ChoiceViewState extends State<ChoiceView> {
+  Line get prompt => widget.prompt;
+
+  @override
+  void initState() {
+    super.initState();
+    Sound.say(prompt.text, prompt.who);
+  }
+
+  @override
+  void dispose() {
+    Sound.hush(prompt.text);
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) => Stack(fit: StackFit.expand, children: [
-        RoomStage(art: art, who: prompt.who, mood: prompt.mood, lift: 300),
+        RoomStage(art: widget.art, who: prompt.who, mood: prompt.mood, lift: 300),
         Positioned(
           left: 16,
           right: 16,
@@ -113,8 +132,8 @@ class ChoiceView extends StatelessWidget {
                 child: Column(mainAxisSize: MainAxisSize.min, children: [
                   Text(prompt.text, textAlign: TextAlign.center, style: T.heading.copyWith(fontSize: 20)),
                   const SizedBox(height: 14),
-                  for (final o in options)
-                    GameButton(o.text, wide: true, tone: Tone.dark, onTap: () => onPick(o)),
+                  for (final o in widget.options)
+                    GameButton(o.text, wide: true, tone: Tone.dark, onTap: () => widget.onPick(o)),
                 ]),
               ),
             ),

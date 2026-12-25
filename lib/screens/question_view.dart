@@ -42,11 +42,12 @@ class _QuestionViewState extends State<QuestionView> with SingleTickerProviderSt
   @override
   void initState() {
     super.initState();
-    _play(_q.intro, () => setState(() => _talk = null));
+    _play(_q.intro, () => _listen());
   }
 
   @override
   void dispose() {
+    Sound.hush(_s.text);
     _shake.dispose();
     super.dispose();
   }
@@ -56,15 +57,22 @@ class _QuestionViewState extends State<QuestionView> with SingleTickerProviderSt
     _after = after;
   }
 
+  /// Back to the statements. The person says the one on the paper.
+  void _listen() {
+    setState(() => _talk = null);
+    Sound.say(_s.text, _q.who);
+  }
+
   void _move(int d) {
     Game.read(context).tick();
     setState(() {
       _i = (_i + d) % _q.statements.length;
       _mood = null;
     });
+    Sound.say(_s.text, _q.who);
   }
 
-  void _press() => setState(() => _play(_s.press, () => setState(() => _talk = null)));
+  void _press() => setState(() => _play(_s.press, () => _listen()));
 
   Future<void> _show() async {
     final id = await pickClue(context, title: 'Which clue breaks this?', action: 'Show this!');
@@ -77,7 +85,7 @@ class _QuestionViewState extends State<QuestionView> with SingleTickerProviderSt
     final game = Game.read(context);
     // Showing the right clue on a statement that is already broken costs nothing.
     if (_broken.contains(_i) && _s.brokenBy(id)) {
-      return setState(() => _play([Line(_q.who, 'You already got me on that one!', 'angry')], () => setState(() => _talk = null)));
+      return setState(() => _play([Line(_q.who, 'You already got me on that one!', 'angry')], () => _listen()));
     }
     game.thud();
     Sound.play('wrong');
@@ -89,7 +97,7 @@ class _QuestionViewState extends State<QuestionView> with SingleTickerProviderSt
         Line(_q.who, replies[_wrong++ % replies.length], 'smug'),
         if (_hearts == 1) const Line('nell', 'One more mistake and I\'m out of here. Think, Nell. Which line can I PROVE is false?', 'sad'),
       ], () {
-        setState(() => _talk = null);
+        _hearts == 0 ? setState(() => _talk = null) : _listen();
         if (_hearts == 0) _lost();
       });
     });
@@ -126,11 +134,13 @@ class _QuestionViewState extends State<QuestionView> with SingleTickerProviderSt
         _i = 0;
       }
     });
+    Sound.say(_s.text, _q.who);
   }
 
   void _caught() {
     final game = Game.read(context);
     game.thud();
+    Sound.hush();
     Sound.play('stamp');
     final s = _s;
     setState(() {
@@ -153,7 +163,7 @@ class _QuestionViewState extends State<QuestionView> with SingleTickerProviderSt
         _mood = null;
         _play(s.caught, () {
           final got = _broken.where((k) => !_q.statements[k].bonus && _q.statements[k].clue != null).length;
-          got >= _q.needed ? setState(() => _play(_q.outro, _finish)) : setState(() => _talk = null);
+          got >= _q.needed ? setState(() => _play(_q.outro, _finish)) : _listen();
         });
       });
     });

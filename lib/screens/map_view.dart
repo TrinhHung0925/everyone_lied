@@ -1,6 +1,7 @@
 import 'dart:math';
 import 'package:flutter/material.dart';
 import '../content/cast.dart';
+import '../content/clues.dart';
 import '../content/rooms.dart';
 import '../content/story.dart' show story;
 import '../core/game_state.dart';
@@ -47,8 +48,9 @@ class _MapViewState extends State<MapView> with TickerProviderStateMixin {
   void initState() {
     super.initState();
     final last = rooms[Game.read(context).lastRoom];
-    final gate = widget.room.map == 'ui/map_mansion' ? '02_dining_room' : widget.room.id == '15_ballroom' ? '13_chapel' : '15_ballroom';
-    _from = last != null && last.map == widget.room.map ? last : rooms[gate]!;
+    // The way in, when the last room is on another map: the first of these that is not the room itself.
+    final gate = switch (widget.room.map) { 'ui/map_mansion' => ['02_dining_room'], 'ui/map_ship' => ['19_sun_deck', '20_bridal_suite'], _ => ['15_ballroom', '13_chapel'] };
+    _from = last != null && last.map == widget.room.map ? last : rooms[gate.firstWhere((id) => id != widget.room.id, orElse: () => gate.first)]!;
     _path = _route(_from, widget.room);
     _walk.duration = Duration(milliseconds: (500 + _length * 2300).round());
     _unlock.addListener(() {
@@ -91,7 +93,7 @@ class _MapViewState extends State<MapView> with TickerProviderStateMixin {
   static List<Offset> _route(Room a, Room b) {
     final from = _spot(a), to = _spot(b);
     if (a.id == b.id) return [from, to];
-    if (a.map == 'ui/map_mansion') {
+    if (a.map != 'ui/map_grounds') {
       const stairs = .505;
       if ((from.dy - to.dy).abs() < .06) return [from, to];
       return [from, Offset(stairs, from.dy), Offset(stairs, to.dy), to];
@@ -196,7 +198,7 @@ class _MapViewState extends State<MapView> with TickerProviderStateMixin {
           Row(children: [
             IconPress('home', label: 'Main menu', onTap: widget.onHome),
             Expanded(child: Center(child: Plate('Chapter ${widget.chapter.number}'))),
-            IconPress('notebook', label: 'Notebook', onTap: widget.onNotebook, badge: '${game.clues.length}'),
+            IconPress('notebook', label: 'Notebook', onTap: widget.onNotebook, badge: '${clueOrder(game.chapter).where(game.clues.contains).length}'),
           ]),
           const SizedBox(height: 2),
           _Track(widget.chapter, widget.beat, _pulse),

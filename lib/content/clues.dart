@@ -1,4 +1,5 @@
 import '../core/models.dart';
+import 'story.dart' show caseTwoAt;
 
 const _all = <Clue>[
   Clue('pearl_earring', 'Pearl Earring', 'clues/pearl_earring', 'One earring. Somewhere there is a very lopsided woman.'),
@@ -48,5 +49,26 @@ const _all = <Clue>[
   Clue('police_notebook', 'Boone\'s Notebook', 'clues/police_notebook', 'Eleven pages of evidence. All of them are donuts.'),
 ];
 
-final Map<String, Clue> clueBook = {for (final c in _all) c.id: c};
-List<String> get clueOrder => [for (final c in _all) c.id];
+/// Clues of the second case. Each case has its own notebook.
+const _two = <Clue>[
+  Clue('grappling_hook', 'Grappling Hook', 'clues/grappling_hook', 'Lavender lint on the rope. Somebody skipped the ticket office.'),
+  Clue('duke_scarf', 'Torn Scarf', 'clues/duke_scarf', 'Half of Duke\'s scarf. There is a kiss on it. It is not Rose\'s color.'),
+  Clue('gold_button', 'Gold Button', 'clues/gold_button', 'Off a white uniform. It was at the railing, right where Duke went over.'),
+  Clue('duke_vows', 'Duke\'s Vows', 'clues/duke_vows', 'I cried twice. On the back it says: "Must tell Rosie. THE PONIES ARE BACK."'),
+  Clue('wig_glue', 'Wig Glue', 'clues/wig_glue', 'Rose\'s. Empty. Today her hair is held on by attitude.'),
+  Clue('poker_chips', 'Poker Chips', 'items/21_casino/poker_chips', 'Four hundred dollars. There is shrimp sauce on every single one.'),
+  Clue('marked_card', 'Four Aces', 'clues/marked_card', 'Somebody had four aces and folded. At one in the morning. Nobody folds four aces.'),
+  Clue('paper_crown', 'Royal Crown', 'items/22_theater/paper_crown', 'Party popper gold. Soaked in seawater. Long live the king.'),
+  Clue('stage_rope', 'Cut Rope', 'clues/stage_rope', 'One clean cut. I have seen this trick before. It had a chandelier on it.'),
+  Clue('insurance_policy', 'Ship Insurance', 'clues/insurance_policy', 'Twenty million dollars if this boat sinks. Signed yesterday.'),
+  Clue('prison_postcard', 'Prison Postcard', 'clues/prison_postcard', '"Proud of you, son. Finish the job. P.S. The last note goes UP." It smells like lemon.'),
+  Clue('guest_book', 'The Guest Book', 'clues/guest_book', 'It is not a guest book. It is a contract. And I signed it.'),
+  Clue('valve_handle', 'Valve Handle', 'items/24_engine_room/valve_handle', 'Big, red, and exactly the size of the hole in the pipe.'),
+  Clue('letter_bundle', 'Lost Letters', 'clues/letter_bundle', 'Forty-four years of them. Rose to Violet. Violet to Rose. Not one was ever delivered.'),
+  Clue('baby_bracelet', 'Baby Bracelet', 'clues/baby_bracelet', 'Tiny. Silver. A heart and an anchor. Somebody kept it safe for a very long time.'),
+];
+
+final Map<String, Clue> clueBook = {for (final c in [..._all, ..._two]) c.id: c};
+
+/// The notebook of the case that [chapter] belongs to, in story order.
+List<String> clueOrder(int chapter) => [for (final c in chapter < caseTwoAt ? _all : _two) c.id];

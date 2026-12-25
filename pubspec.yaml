@@ -61,6 +61,7 @@ flutter:
     - assets/anim/biscuit_suspicious/
     - assets/anim/biscuit_walk/
     - assets/anim/boone_act/
+    - assets/anim/captain_act/
     - assets/anim/chet_act/
     - assets/anim/couple_waltz/
     - assets/anim/dolly_act/
@@ -78,9 +79,11 @@ flutter:
     - assets/anim/preston_act/
     - assets/anim/rat_run/
     - assets/anim/rose_act/
+    - assets/anim/violet_act/
     - assets/anim/vivian_act/
     - assets/characters/bea/
     - assets/characters/boone/
+    - assets/characters/captain/
     - assets/characters/chet/
     - assets/characters/dolly/
     - assets/characters/duke/
@@ -91,6 +94,7 @@ flutter:
     - assets/characters/pony/
     - assets/characters/preston/
     - assets/characters/rose/
+    - assets/characters/violet/
     - assets/characters/vivian/
     - assets/clues/
     - assets/fx/cake_splat/
@@ -128,6 +132,12 @@ flutter:
     - assets/items/16_clock_tower/
     - assets/items/17_pickle_factory/
     - assets/items/18_servants_passage/
+    - assets/items/19_sun_deck/
+    - assets/items/20_bridal_suite/
+    - assets/items/21_casino/
+    - assets/items/22_theater/
+    - assets/items/23_bridge/
+    - assets/items/24_engine_room/
     - assets/rooms/
     - assets/scenes/
     - assets/ui/

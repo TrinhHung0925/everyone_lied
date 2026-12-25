@@ -7,15 +7,36 @@ import 'game_state.dart';
 
 /// Music and effects. A sound that fails to load is skipped, it never stops the game.
 abstract final class Sound {
-  static const _effects = ['tap', 'tick', 'find', 'clue', 'wrong', 'coin', 'win', 'stamp', 'thunder', 'crunch', 'door', 'bark', 'hum_down', 'hum_down_low', 'hum_up', 'blip_low', 'blip_mid', 'blip_high', 'click', 'back', 'page', 'sting', 'crash', 'bell', 'heart', 'splash'];
+  static const _effects = ['tap', 'tick', 'find', 'clue', 'wrong', 'coin', 'win', 'stamp', 'thunder', 'crunch', 'door', 'bark', 'hum_down', 'hum_down_low', 'hum_up', 'blip_low', 'blip_mid', 'blip_high', 'click', 'back', 'page', 'sting', 'crash', 'bell', 'heart', 'splash', 'horn'];
   static const _fullVolume = .5, _underVoice = .17;
   static final Map<String, AudioPlayer> _players = {};
   static final AudioPlayer _music = AudioPlayer();
 
-  /// The narrator is the phone's own reading voice, so it adds nothing to the app size.
+  /// Everybody speaks with the phone's own voices, so speech adds nothing to the app size.
+  /// Names are tried in order. Pitch and speed then make a person out of a voice.
+  /// Most iPhones have only one natural male voice, so each list ends with a stylised one that nobody else on screen has.
+  static const _narrator = _Role(['daniel', 'arthur', 'oliver', 'jamie'], male: true, pitch: .9, rate: .47);
+  static const _roles = <String, _Role>{
+    'nell': _Role(['ava', 'zoe', 'allison', 'samantha', 'nicky'], pitch: 1.14, rate: .52),
+    'rose': _Role(['susan', 'samantha', 'nicky'], pitch: .74, rate: .47),
+    'violet': _Role(['joelle', 'en-us.grandma'], pitch: .9, rate: .53),
+    'vivian': _Role(['serena', 'kate', 'stephanie', 'martha', 'moira'], pitch: .92, rate: .45),
+    'dolly': _Role(['joelle', 'nicky', 'tessa', 'samantha'], pitch: .96, rate: .57),
+    'bea': _Role(['karen', 'catherine', 'matilda'], pitch: .78, rate: .49),
+    'chet': _Role(['evan', 'aaron', 'tom', 'nathan', 'en-us.reed'], male: true, pitch: 1.08, rate: .57),
+    'boone': _Role(['tom', 'aaron', 'nathan', 'evan', 'en-us.rocko'], male: true, pitch: .72, rate: .43),
+    'preston': _Role(['nathan', 'evan', 'aaron', 'en-us.eddy'], male: true, pitch: 1.3, rate: .58),
+    'grubb': _Role(['aaron', 'tom', 'evan', 'en-us.grandpa'], male: true, pitch: .84, rate: .44),
+    'marsh': _Role(['lee', 'gordon', 'aaron', 'en-gb.eddy'], male: true, pitch: .95, rate: .51),
+    'pemberton': _Role(['arthur', 'oliver', 'daniel'], male: true, pitch: .72, rate: .41),
+    'duke': _Role(['oliver', 'arthur', 'en-gb.reed'], male: true, pitch: .78, rate: .42),
+    'captain': _Role(['gordon', 'lee', 'nathan', 'aaron', 'en-gb.rocko'], male: true, pitch: 1.0, rate: .47),
+  };
   static final FlutterTts _voice = FlutterTts();
-  static bool _voiceReady = false;
-  static String? _speaking;
+  static bool _voiceReady = false, _started = false;
+  static List<Map<String, String>> _all = const [];
+  static final Map<_Role, Map<String, String>?> _cast = {};
+  static String? _speaking, _speaker;
   static double get _musicVolume => _speaking == null ? _fullVolume : _underVoice;
   static late GameState _game;
   static String? _wanted, _playing;
@@ -34,7 +55,7 @@ abstract final class Sound {
           android: const AudioContextAndroid(usageType: AndroidUsageType.game, contentType: AndroidContentType.sonification, audioFocus: AndroidAudioFocus.none),
         )));
     await _try('music loop', () => _music.setReleaseMode(ReleaseMode.loop));
-    await _try('narrator', _openVoice);
+    await _try('voices', _openVoice);
     await Future.wait([
       for (final id in _effects)
         _try(id, () async {
@@ -61,59 +82,76 @@ abstract final class Sound {
       await _voice.autoStopSharedSession(false);
     }
     await _voice.setLanguage('en-US');
-    final all = [for (final v in (await _voice.getVoices as List? ?? const [])) if (v is Map) v.map((k, x) => MapEntry('$k', '$x'))];
-    int score(Map<String, String> v) {
-      final locale = (v['locale'] ?? '').replaceAll('_', '-'), id = (v['identifier'] ?? v['name'] ?? '').toLowerCase();
-      if (!locale.startsWith('en-') || v['network_required'] == '1') return -1;
-      // Skip the robot and joke voices that come with iOS.
-      if (id.contains('eloquence') || id.contains('speech.synthesis')) return -1;
-      final quality = switch (v['quality']) { 'premium' => 40, 'enhanced' || 'very high' => 30, 'high' => 15, _ => 0 };
-      // A dry British gentleman is best, then any male voice.
-      final fit = id.contains('daniel') ? 14 : v['gender'] == 'male' ? 10 : 0;
-      return 1 + quality + fit + (locale == 'en-GB' ? 6 : locale == 'en-US' ? 4 : 0);
-    }
-
-    all.sort((a, b) => score(b) - score(a));
-    if (all.isNotEmpty && score(all.first) > 0) {
-      final v = all.first;
-      await _voice.setVoice({'name': v['name'] ?? '', 'locale': v['locale'] ?? '', if (v['identifier'] != null) 'identifier': v['identifier']!});
-    }
-    await _voice.setSpeechRate(.47);
-    await _voice.setPitch(.9);
-    _voice.setCompletionHandler(_quiet);
-    _voice.setErrorHandler((_) => _quiet());
+    _all = [for (final v in (await _voice.getVoices as List? ?? const [])) if (v is Map) v.map((k, x) => MapEntry('$k', '$x'))];
+    // A line that was cut off by the next one must not turn the music up again.
+    _voice.setCompletionHandler(() => _started ? _quiet() : null);
+    _voice.setErrorHandler((_) => _started ? _quiet() : null);
     _voiceReady = true;
     // The first card may already be waiting for its voice.
     final waiting = _speaking;
-    if (waiting != null) say(waiting);
+    if (waiting != null) say(waiting, _speaker);
+  }
+
+  /// The best voice on this phone for [role], or null when there is none that fits.
+  static Map<String, String>? _find(_Role role) {
+    int score(Map<String, String> v) {
+      final locale = (v['locale'] ?? '').replaceAll('_', '-'), id = '${v['identifier'] ?? ''} ${v['name'] ?? ''}'.toLowerCase();
+      if (!locale.startsWith('en-') || v['network_required'] == '1') return -1;
+      final wish = role.names.indexWhere(id.contains);
+      // The joke voices that come with iOS are never used, the stylised ones only when a role asks for them.
+      if (id.contains('speech.synthesis') || (wish < 0 && id.contains('eloquence'))) return -1;
+      final gender = v['gender'] == 'male' || v['gender'] == 'female' ? ((v['gender'] == 'male') == role.male ? 60 : 0) : 20;
+      final quality = switch (v['quality']) { 'premium' => 25, 'enhanced' || 'very high' => 20, 'high' => 10, _ => 0 };
+      return 1 + (wish < 0 ? 0 : 100 - wish * 8) + gender + quality + (locale == 'en-US' ? 4 : locale == 'en-GB' ? 2 : 0);
+    }
+
+    Map<String, String>? best;
+    var top = 0;
+    for (final v in _all) {
+      final n = score(v);
+      if (n > top) (best, top) = (v, n);
+    }
+    return best;
   }
 
   /// Words in capitals would be spelled letter by letter, so they are read as normal words.
-  static String _readable(String text) => text.replaceAll('Hm-hm-HMM?', '').replaceAllMapped(RegExp(r'\b[A-Z]{3,}\b'), (m) => m[0]!.toLowerCase());
+  /// The jingle has its own recorded hum, so it is never read out.
+  static String _readable(String text) => text.replaceAll(RegExp(r'Hm-hm-(HMM\?|hmm\.)'), '').replaceAllMapped(RegExp(r'\b[A-Z]{3,}\b'), (m) => m[0]!.toLowerCase());
 
-  /// The narrator reads [text] while the music steps back. Returns the rough length in seconds, or null when the voice is off.
-  static double? say(String text) {
-    if (!_game.narrator || _paused) {
+  /// [who] says [text] while the music steps back. Null is the narrator.
+  /// Returns the rough length in seconds, or null when voices are off or there is nothing to say.
+  static double? say(String text, [String? who]) {
+    final words = _readable(text);
+    if (!_game.narrator || _paused || who == 'pony' || !words.contains(RegExp('[A-Za-z]'))) {
       hush();
       return null;
     }
+    final role = _roles[who] ?? _narrator;
     _speaking = text;
+    _speaker = who;
+    _started = false;
     if (_voiceReady) {
-      unawaited(_try('narrator', () async {
+      unawaited(_try('voice', () async {
         await _voice.stop();
         if (_speaking != text) return;
         await _music.setVolume(_musicVolume);
-        await _voice.speak(_readable(text));
+        final v = _cast.putIfAbsent(role, () => _find(role));
+        if (v != null) await _voice.setVoice({'name': v['name'] ?? '', 'locale': v['locale'] ?? '', if (v['identifier'] != null) 'identifier': v['identifier']!});
+        await _voice.setSpeechRate(role.rate);
+        await _voice.setPitch(role.pitch);
+        if (_speaking != text) return;
+        _started = true;
+        await _voice.speak(words);
       }));
     }
-    return .5 + text.length / 15.5;
+    return .5 + words.length / 15.5 * .47 / role.rate;
   }
 
-  /// Stops the narrator. With [text], only when that line is the one being read.
+  /// Stops the voice. With [text], only when that line is the one being read.
   static void hush([String? text]) {
     if (_speaking == null || (text != null && text != _speaking)) return;
     _quiet();
-    unawaited(_try('narrator stop', () async => await _voice.stop()));
+    unawaited(_try('voice stop', () async => await _voice.stop()));
   }
 
   static void _quiet() {
@@ -171,6 +209,14 @@ abstract final class Sound {
       _switching = false;
     }
   }
+}
+
+/// How one person sounds: wished voice names, then pitch and speed.
+class _Role {
+  const _Role(this.names, {this.male = false, required this.pitch, required this.rate});
+  final List<String> names;
+  final bool male;
+  final double pitch, rate;
 }
 
 /// Goes quiet when the player leaves the app.

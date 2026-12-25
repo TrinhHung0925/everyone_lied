@@ -2,7 +2,7 @@ import 'dart:math';
 import 'dart:ui' as ui;
 import 'package:flutter/material.dart';
 import '../content/endings.dart';
-import '../content/story.dart' show story;
+import '../content/story.dart' show caseTwoAt, story;
 import '../core/assets.dart';
 import '../core/game_state.dart';
 import '../core/models.dart';
@@ -22,7 +22,10 @@ class CaseBoard extends StatefulWidget {
 }
 
 class _CaseBoardState extends State<CaseBoard> with TickerProviderStateMixin {
-  static const _pitch = 194.0, _top = 100.0, _photoW = 152.0, _photoH = 164.0;
+  static const _pitch = 194.0, _top = 100.0, _photoW = 152.0, _photoH = 164.0, _caseGap = 104.0;
+
+  /// A build for trying things out can open case two at once: --dart-define=OPEN_ALL=true
+  static const _openAll = bool.fromEnvironment('OPEN_ALL');
 
   late final AnimationController _t = AnimationController(vsync: this, duration: const Duration(milliseconds: 4200));
   late final AnimationController _pulse = AnimationController(vsync: this, duration: const Duration(milliseconds: 900))..repeat(reverse: true);
@@ -32,7 +35,11 @@ class _CaseBoardState extends State<CaseBoard> with TickerProviderStateMixin {
   bool _ready = false;
 
   /// The newest chapter the player may open.
-  late final int _now = widget.unlock ?? Game.read(context).furthest;
+  late final int _now = widget.unlock ?? _newest(Game.read(context));
+  static int _newest(GameState game) => max(game.furthest, _openAll || (game.furthest == caseTwoAt - 1 && game.endings.contains('end_true')) ? caseTwoAt : 0);
+
+  /// Height of the pin of chapter [i]. Case two starts lower, under its own ribbon.
+  static double _pinY(int i) => _top + i * _pitch + (i >= caseTwoAt ? _caseGap : 0);
 
   double _part(double from, double to) => ((_t.value - from) / (to - from)).clamp(0.0, 1.0);
 
@@ -55,7 +62,7 @@ class _CaseBoardState extends State<CaseBoard> with TickerProviderStateMixin {
     WidgetsBinding.instance.addPostFrameCallback((_) => _show());
   }
 
-  double _scrollTo(int i) => (_top + i * _pitch - _scroll.position.viewportDimension * .36).clamp(0.0, _scroll.position.maxScrollExtent);
+  double _scrollTo(int i) => (_pinY(i) - _scroll.position.viewportDimension * .36).clamp(0.0, _scroll.position.maxScrollExtent);
 
   Future<void> _show() async {
     if (!mounted) return;
@@ -84,7 +91,7 @@ class _CaseBoardState extends State<CaseBoard> with TickerProviderStateMixin {
     super.dispose();
   }
 
-  bool _done(GameState game, int i) => i < _now || (i == story.length - 1 && _now == i && widget.unlock == null && game.endings.isNotEmpty);
+  bool _done(GameState game, int i) => i < _now || (_now == i && widget.unlock == null && game.endings.contains(i == story.length - 1 ? 'end_two' : i == caseTwoAt - 1 ? 'end_true' : ''));
 
   static (int, int) _stars(GameState game, Chapter c) {
     var lit = 0, total = 0;
@@ -189,11 +196,11 @@ class _CaseBoardState extends State<CaseBoard> with TickerProviderStateMixin {
 
   Widget _photos(GameState game, double w) {
     // Photos swing left and right. The pin is at the top of each photo.
-    Offset pin(int i) => Offset(w * (i.isEven ? .27 : .73), _top + i * _pitch);
+    Offset pin(int i) => Offset(w * (i.isEven ? .27 : .73), _pinY(i));
     final pins = [for (var i = 0; i < story.length; i++) pin(i)];
     return SizedBox(
       width: w,
-      height: _top + story.length * _pitch + 10,
+      height: _pinY(story.length - 1) + _pitch + 10,
       child: Stack(clipBehavior: Clip.none, children: [
         for (final (i, c) in story.indexed) ...[
           if (_note(game, c, i) case final note?)
@@ -206,6 +213,7 @@ class _CaseBoardState extends State<CaseBoard> with TickerProviderStateMixin {
           Positioned(left: pin(i).dx - _photoW / 2, top: pin(i).dy - 8, width: _photoW, height: _photoH, child: _photo(game, c, i)),
         ],
         Positioned.fill(child: IgnorePointer(child: CustomPaint(painter: _StringPainter(pins, _now, _t, _part)))),
+        Positioned(left: 0, right: 0, top: _pinY(caseTwoAt) - 122, child: const Center(child: Ribbon('Case two', width: 250))),
         AnimatedBuilder(
           animation: _t,
           builder: (_, _) {
@@ -228,12 +236,12 @@ class _CaseBoardState extends State<CaseBoard> with TickerProviderStateMixin {
 
   /// Yellow note next to a photo. Far chapters have none, so they stay a mystery.
   Widget? _note(GameState game, Chapter c, int i) {
-    final last = i == story.length - 1;
-    if (i > _now + 1 && !last) return null;
+    final hint = switch (i) { const (caseTwoAt - 1) => ('FINAL CHAPTER', 'Somebody in this house did it.'), caseTwoAt => ('NEW CASE', 'There is a boat. There is a wedding. There is a problem.'), _ => null };
+    if (i > _now + 1 && hint == null) return null;
     final (lit, total) = _stars(game, c);
     final open = i <= _now;
-    final head = open ? 'CHAPTER ${c.number}' : i == _now + 1 ? 'UP NEXT' : 'FINAL CHAPTER';
-    final text = i <= _now + 1 ? c.tease : 'Somebody in this house did it.';
+    final head = open ? 'CHAPTER ${c.number}' : i == _now + 1 ? 'UP NEXT' : hint!.$1;
+    final text = i <= _now + 1 ? c.tease : hint!.$2;
     final note = DecoratedBox(
       decoration: BoxDecoration(
         color: open ? const Color(0xFFFFE492) : const Color(0xFFE9D3A2),

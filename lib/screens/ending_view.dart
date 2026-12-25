@@ -8,9 +8,12 @@ import '../widgets/sprite.dart';
 import '../widgets/ui.dart';
 
 class EndingView extends StatelessWidget {
-  const EndingView(this.id, {super.key, required this.onAgain, required this.onHome});
+  const EndingView(this.id, {super.key, required this.onAgain, required this.onHome, this.onNextCase});
   final String id;
   final VoidCallback onAgain, onHome;
+
+  /// Opens the case that follows this ending.
+  final VoidCallback? onNextCase;
 
   @override
   Widget build(BuildContext context) {
@@ -24,7 +27,7 @@ class EndingView extends StatelessWidget {
         child: Padding(
           padding: const EdgeInsets.fromLTRB(22, 14, 22, 14),
           child: Column(children: [
-            Text(e.good ? 'THE TRUE ENDING' : 'ENDINGS FOUND: ${game.endings.length} OF ${endingBook.length}', style: T.typed.copyWith(color: C.goldLight)),
+            Text(e.good ? (id == 'end_two' ? 'CASE TWO CLOSED' : 'THE TRUE ENDING') : 'ENDINGS FOUND: ${game.endings.length} OF ${endingBook.length}', style: T.typed.copyWith(color: C.goldLight)),
             const Spacer(),
             Text(e.title, textAlign: TextAlign.center, style: T.title.copyWith(fontSize: 40, shadows: const [Shadow(blurRadius: 16, color: Colors.black)])),
             const SizedBox(height: 10),
@@ -39,7 +42,8 @@ class EndingView extends StatelessWidget {
                 const Sprite('anim/biscuit_dance', height: 96, width: 90),
               ]),
               const SizedBox(height: 14),
-              ConstrainedBox(constraints: const BoxConstraints(maxWidth: 420), child: GameButton('Back to the mansion', wide: true, icon: 'home', onTap: onHome)),
+              if (onNextCase != null) ConstrainedBox(constraints: const BoxConstraints(maxWidth: 420), child: GameButton('Case two: set sail', wide: true, icon: 'magnifier', onTap: onNextCase)),
+              ConstrainedBox(constraints: const BoxConstraints(maxWidth: 420), child: GameButton('Main menu', wide: true, tone: onNextCase == null ? Tone.gold : Tone.dark, icon: 'home', onTap: onHome)),
             ] else ...[
               ConstrainedBox(constraints: const BoxConstraints(maxWidth: 420), child: GameButton('Accuse again', wide: true, tone: Tone.red, icon: 'accuse', onTap: onAgain)),
               ConstrainedBox(constraints: const BoxConstraints(maxWidth: 420), child: GameButton('Main menu', wide: true, tone: Tone.dark, icon: 'home', onTap: onHome)),

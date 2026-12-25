@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import '../content/cast.dart';
 import '../content/rooms.dart';
-import '../content/story.dart' show story;
+import '../content/story.dart' show caseTwoAt, story;
 import '../core/assets.dart';
 import '../core/game_state.dart';
 import '../core/models.dart';
@@ -47,7 +47,19 @@ class _GameScreenState extends State<GameScreen> {
     } else if (game.chapter + 1 < story.length) {
       Sound.play('win');
       setState(() => _closing = story[game.chapter]);
+    } else {
+      Sound.play('win');
+      _end('end_two');
     }
+  }
+
+  /// From the true ending of case one straight to the ship.
+  void _nextCase() {
+    final game = Game.read(context);
+    _ending = null;
+    _titleSeen = false;
+    if (caseTwoAt > game.furthest) _unlocking = caseTwoAt;
+    game.goTo(caseTwoAt, 0);
   }
 
   void _nextChapter() {
@@ -89,7 +101,7 @@ class _GameScreenState extends State<GameScreen> {
 
   /// The tune that fits this moment of the story.
   String _tune(Chapter chapter, Beat beat) {
-    if (_ending != null) return _ending == 'end_true' ? 'warm' : 'mansion';
+    if (_ending != null) return _ending == 'end_true' || _ending == 'end_two' ? 'warm' : 'mansion';
     return switch (beat) {
       SearchBeat _ => 'search',
       QuestionBeat _ || AccuseBeat _ => 'tense',
@@ -121,7 +133,7 @@ class _GameScreenState extends State<GameScreen> {
 
     final Widget view;
     if (_ending != null) {
-      view = EndingView(_ending!, key: ValueKey(_ending), onAgain: () => setState(() => _ending = null), onHome: _home);
+      view = EndingView(_ending!, key: ValueKey(_ending), onAgain: () => setState(() => _ending = null), onHome: _home, onNextCase: _ending == 'end_true' ? _nextCase : null);
     } else if (_closing != null) {
       view = ChapterDone(chapter, story[game.chapter + 1], key: ValueKey('done_${chapter.number}'), onNext: _nextChapter, onHome: _home);
     } else if (_unlocking != null) {

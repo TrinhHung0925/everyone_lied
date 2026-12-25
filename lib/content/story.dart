@@ -1,9 +1,13 @@
 import '../core/models.dart';
+import 'story_two.dart';
 
-const n = 'nell', r = 'rose', v = 'vivian', c = 'chet', p = 'pemberton', m = 'marsh', d = 'dolly', ps = 'preston', b = 'bea', g = 'grubb', s = 'boone', dk = 'duke', po = 'pony';
+const n = 'nell', r = 'rose', v = 'vivian', c = 'chet', p = 'pemberton', m = 'marsh', d = 'dolly', ps = 'preston', b = 'bea', g = 'grubb', s = 'boone', dk = 'duke', po = 'pony', vi = 'violet', ca = 'captain';
 
 // How to read the humming: the pickle jingle ends on a LOW note, written "Hm-hm-hmm."
 // Only the poisoner ends it on a HIGH note, written "Hm-hm-HMM?". Keep that spelling exact.
+
+/// Index of the first chapter of case two. It opens after the true ending of case one.
+const caseTwoAt = 10;
 
 const story = <Chapter>[
   Chapter(1, 'The Last Birthday', 'Eighty candles. One victim. Zero people who can keep a story straight.', cover: 'scenes/ch1_1_arrival', [
@@ -666,6 +670,7 @@ const story = <Chapter>[
     ], storm: true),
     AccuseBeat(),
   ]),
+  ...caseTwo,
 ];
 
 /// Lines after the right person and the right proof.

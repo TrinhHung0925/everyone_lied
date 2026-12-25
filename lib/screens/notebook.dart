@@ -27,8 +27,8 @@ class _Notebook extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final have = Game.of(context).clues;
-    final list = [for (final id in clueOrder) if (have.contains(id)) clueBook[id]!].reversed.toList();
+    final game = Game.of(context), have = game.clues;
+    final list = [for (final id in clueOrder(game.chapter)) if (have.contains(id)) clueBook[id]!].reversed.toList();
     return Container(
       decoration: const BoxDecoration(
         color: Color(0xFF6B3A22),
